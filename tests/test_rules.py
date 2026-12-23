@@ -185,8 +185,9 @@ def test_any_missing_invoice_field_goes_to_review(field):
 
 @pytest.mark.parametrize("field", InvoiceLine.model_fields)
 def test_any_missing_line_field_goes_to_review(field):
-    # The code may be missing when there is a name, so remove both.
-    gone = {field: None, "description": None} if field == "code" else {field: None}
+    # A code or a name is enough, so remove both.
+    both = {"code": None, "description": None}
+    gone = both if field in both else {field: None}
     broken = line().model_copy(update=gone)
     assert codes(invoice(lines=(broken, PEN))) == {IssueCode.UNREADABLE}
 
@@ -293,3 +294,29 @@ def test_codes_keep_the_point_in_numbers():
     assert codes(bill, po, dn) == set()
     bill = bill.model_copy(update={"lines": (line(code="C15"),)})
     assert codes(bill, po, dn) == {IssueCode.NOT_ORDERED, IssueCode.OVER_DELIVERED}
+
+
+@pytest.mark.parametrize(
+    ("short", "same"),
+    [
+        ("Example Paper House", True),
+        ("Example Paper", True),
+        ("EXAMPLE PAPER...", True),
+        ("Example Paper Ho…", True),
+        ("Example Paint Ho…", False),
+        ("Exam…", False),
+        ("Example", False),
+        ("Example Paint", False),
+        ("Paper House", False),
+    ],
+)
+def test_a_delivery_note_may_cut_the_supplier_name_short(short, same):
+    full = "Example Paper House"
+    found = codes(invoice(supplier=full), order(supplier=full), delivery(supplier=short))
+    assert found == (set() if same else {IssueCode.WRONG_DOCUMENT})
+
+
+def test_the_order_must_show_the_full_supplier_name():
+    long, short = "Example Paper House", "Example Paper"
+    found = codes(invoice(supplier=long), order(supplier=short), delivery(supplier=long))
+    assert found == {IssueCode.WRONG_DOCUMENT}

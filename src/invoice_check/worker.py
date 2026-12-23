@@ -5,6 +5,7 @@ The queue is the checks table, so nothing is lost when the server restarts.
 
 import json
 import logging
+import re
 import threading
 import time
 from collections.abc import Callable
@@ -25,6 +26,7 @@ from .rules import check_invoice
 
 log = logging.getLogger("invoice_check")
 KINDS = {"order": PurchaseOrder, "delivery": DeliveryNote, "invoice": Invoice}
+REJECTED = re.compile(r"\b(?:rejected|damaged|refused)\b", re.IGNORECASE)
 PAPERS = {"order": "purchase order", "delivery": "delivery note", "invoice": "bill"}
 RETRY_SECONDS = (30, 120)  # after the last one, a person takes over
 LOCK_MINUTES = 10
@@ -105,17 +107,19 @@ def _read_and_check(pool, ask: Ask | None, job: dict) -> str:
         rows = db.execute(
             "SELECT kind, content, answer FROM documents WHERE check_id = %s", [job["id"]]
         ).fetchall()
-    documents, pictures = {}, []
+    documents, pictures, rejected = {}, [], False
     for row in rows:
         kind = KINDS[row["kind"]]
         body, text = question(kind, row["content"])
         if text is None:
             pictures.append(row["kind"])
+        elif row["kind"] == "delivery":
+            rejected = bool(REJECTED.search(text))
         answer = row["answer"]
         if answer is None:
             answer = _read(pool, ask, job["id"], row["kind"], body)
         documents[row["kind"]] = to_document(kind, answer, text)
-    return _finish(pool, job, documents, pictures)
+    return _finish(pool, job, documents, pictures, rejected)
 
 
 def _read(pool, ask: Ask | None, check_id: int, kind: str, body: dict) -> dict:
@@ -151,7 +155,7 @@ def _read(pool, ask: Ask | None, check_id: int, kind: str, body: dict) -> dict:
     return reply["answer"]
 
 
-def _finish(pool, job: dict, documents: dict, pictures: list[str]) -> str:
+def _finish(pool, job: dict, documents: dict, pictures: list[str], rejected: bool) -> str:
     with pool.connection() as db:
         # One at a time, so two copies of a bill cannot both miss each other.
         db.execute("SELECT pg_advisory_xact_lock(%s)", [CHECK_LOCK])
@@ -166,6 +170,10 @@ def _finish(pool, job: dict, documents: dict, pictures: list[str]) -> str:
             )
         ]
         issues = find_issues(documents, earlier, pictures)
+        if rejected:
+            # The number that arrived is then not the number to pay for.
+            message = "The delivery note speaks of damaged or rejected goods. Compare the numbers"
+            issues.append(Issue(code=IssueCode.OVER_DELIVERED, message=message))
         status = "needs_review" if issues else "passed"
         if not _close(db, job, status, issues):
             return "taken over"

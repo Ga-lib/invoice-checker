@@ -24,6 +24,28 @@ from .models import DeliveryNote, Invoice, PurchaseOrder
 Document = PurchaseOrder | DeliveryNote | Invoice
 URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 GROUPED = r"[0-9]{1,3}(?:,[0-9]{2,3})*,[0-9]{3}"  # 1,234,567 or 12,34,567
+# Signs and words that may stand next to an amount, and the currency they mean.
+CURRENCIES = {
+    "$": "USD",
+    "us$": "USD",
+    "usd": "USD",
+    "৳": "BDT",
+    "tk": "BDT",
+    "taka": "BDT",
+    "bdt": "BDT",
+    "€": "EUR",
+    "eur": "EUR",
+    "£": "GBP",
+    "gbp": "GBP",
+    "₹": "INR",
+    "inr": "INR",
+}
+MARK = "|".join(re.escape(mark) for mark in sorted(CURRENCIES, key=len, reverse=True))
+AMOUNT = re.compile(
+    rf"(?:({MARK})\.?\s?)?([0-9]+|{GROUPED})(?:\.([0-9]{{2}}))?(?:\s?({MARK})\.?)?", re.IGNORECASE
+)
+# Long names are broken over two lines, with other cells in between.
+WRAPPED_FIELDS = {"description", "supplier"}
 MONEY_FIELDS = {"unit_price", "line_total", "subtotal", "vat", "total"}
 HINTS = {
     "number": "this document's own number",
@@ -207,19 +229,50 @@ def to_document(kind: type[Document], answer: dict, text: str | None) -> Documen
     rows = answer.get("lines")
     line = line_type(kind)
     lines = tuple(line(**fields(line, row)) for row in (rows if isinstance(rows, list) else []))
-    return kind(**fields(kind, answer), lines=lines)
+    values = fields(kind, answer)
+    if "currency" in values and values["currency"] is None:
+        values["currency"] = _currency_of_amounts(answer, text)
+    return kind(**values, lines=lines)
+
+
+def _currency_of_amounts(answer: dict, text: str | None) -> str | None:
+    """The currency from the signs next to the amounts, if they all agree."""
+    rows = answer.get("lines")
+    found = set()
+    for source in [answer, *(rows if isinstance(rows, list) else [])]:
+        for field in MONEY_FIELDS if isinstance(source, dict) else ():
+            copied = source.get(field)
+            if isinstance(copied, str) and _printed(field, " ".join(copied.split()), text):
+                amount = AMOUNT.fullmatch(" ".join(copied.split()))
+                found |= (
+                    {CURRENCIES[m.lower()] for m in (amount[1], amount[4]) if m}
+                    if amount
+                    else set()
+                )
+    return found.pop() if len(found) == 1 else None
 
 
 def _value(field: str, copied, text: str | None) -> str | int | Decimal | None:
     if not isinstance(copied, str):
         return None
     copied = " ".join(copied.split())
-    # It must be printed as a whole word: "12" is not found inside "120" or "12.50".
-    if not copied:
-        return None
-    if text is not None and not re.search(rf"(?<![\w.,]){re.escape(copied)}(?!\w|[.,]\d)", text):
-        return None
-    return parse(field, copied)
+    return parse(field, copied) if copied and _printed(field, copied, text) else None
+
+
+def _printed(field: str, copied: str, text: str | None) -> bool:
+    """It must be there as a whole word: "12" is not found inside "120" or "12.50"."""
+    if text is None:
+        return True
+    start, end = r"(?<![\w.,])", r"(?!\w|[.,]\d)"
+    if field == "currency":
+        end = r"(?![^\W\d])"  # the amount may follow at once, as in $50 or Tk50
+    if re.search(start + re.escape(copied) + end, text):
+        return True
+    if field not in WRAPPED_FIELDS:
+        return False
+    # Every word, in the same order and close together.
+    words = [start + re.escape(word) + end for word in copied.split()]
+    return bool(re.search(r".{1,80}?".join(words), text))
 
 
 def parse(field: str, copied: str) -> str | int | Decimal | None:
@@ -233,10 +286,14 @@ def parse(field: str, copied: str) -> str | int | Decimal | None:
     if field == "vat_rate":
         rate = re.fullmatch(r"([0-9]{1,2})(?:\.([0-9]{1,2}))?\s?%", copied)
         return int(rate[1]) * 100 + int((rate[2] or "").ljust(2, "0")) if rate else None
+    if field == "currency":
+        return CURRENCIES.get(copied.lower().rstrip("."), copied)
     return copied
 
 
 def parse_money(copied: str) -> int | None:
-    """'1,234.50' and '1,23,456.50' to paisa. Anything unclear gives None."""
-    match = re.fullmatch(rf"([0-9]+|{GROUPED})(?:\.([0-9]{{2}}))?", copied)
-    return int(match[1].replace(",", "")) * 100 + int(match[2] or 0) if match else None
+    """'1,234.50', '1,23,456.50' and '$1,234.50' to paisa. Anything unclear gives None."""
+    match = AMOUNT.fullmatch(copied)
+    if not match or (match[1] and match[4]):
+        return None
+    return int(match[2].replace(",", "")) * 100 + int(match[3] or 0)

@@ -3,6 +3,7 @@
 import csv
 import json
 import os
+import re
 from dataclasses import replace
 from io import BytesIO, StringIO
 from pathlib import Path
@@ -775,3 +776,21 @@ def test_the_real_worker_thread_does_the_work(clean_database, reader, monkeypatc
         while get(app, check_id)["status"] != "passed" and time.monotonic() < deadline:
             time.sleep(0.1)
         assert get(app, check_id)["status"] == "passed"
+
+
+@pytest.mark.parametrize(
+    ("words", "found"),
+    [("3 Crushed/Damaged - Rejected at Dock", True), ("Good / Intact", False), ("refused", True)],
+)
+def test_words_for_goods_that_were_not_accepted(words, found):
+    assert bool(worker.REJECTED.search(words)) == found
+
+
+def test_damaged_goods_go_to_a_person(app, monkeypatch):
+    monkeypatch.setattr(worker, "REJECTED", re.compile("DELIVERY NOTE"))
+    sign_in(app)
+    check_id = upload(app, CLEAN)
+    assert app.work()
+    check = get(app, check_id)
+    assert check["status"] == "needs_review"
+    assert "damaged or rejected" in check["issues"][0]["message"]

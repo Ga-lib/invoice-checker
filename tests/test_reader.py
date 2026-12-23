@@ -76,6 +76,14 @@ def test_vat_rate(printed, rate):
         ("1.5", None),
         ("12,34", None),
         ("-5.00", None),
+        ("$22.50", 2250),
+        ("US$ 1,960.00", 196000),
+        ("৳520", 52000),
+        ("Tk. 520.00", 52000),
+        ("520.00 BDT", 52000),
+        ("$5 USD", None),
+        ("($5.00)", None),
+        ("x5.00", None),
         ("abc", None),
         ("৫২০", None),
     ],
@@ -160,3 +168,39 @@ def test_quantities(printed, quantity):
         to_document(DeliveryNote, answer(quantity=printed), f"PEN {printed}").model_dump_json()
     )
     assert saved.lines[0].quantity == read
+
+
+@pytest.mark.parametrize(
+    ("copied", "text", "currency"),
+    [
+        ("$", "Total | $50.00", "USD"),
+        ("Tk", "Total | Tk50.00", "BDT"),
+        ("BDT", "Currency | BDT Total | 50.00", "BDT"),
+        ("USD", "Total | 50.00", None),
+        (None, "Total | $50.00", "USD"),
+        (None, "Total | 50.00", None),
+    ],
+)
+def test_currency(copied, text, currency):
+    total = "$50.00" if copied is None and "$" in text else "50.00"
+    assert to_document(Invoice, {"currency": copied, "total": total}, text).currency == currency
+
+
+def test_two_currencies_are_unclear():
+    read = to_document(Invoice, {"total": "$50.00", "vat": "€5.00"}, "VAT €5.00 Total $50.00")
+    assert read.currency is None
+
+
+@pytest.mark.parametrize(
+    ("name", "kept"),
+    [
+        ("Tissue box, large", True),  # broken over two lines, with cells in between
+        ("large Tissue box,", False),
+        ("Tissue box, small", False),
+    ],
+)
+def test_a_name_over_two_lines(name, kept):
+    text = "1 | Tissue box, | 30 | $65.00\nlarge | white"
+    row = {"code": None, "description": name, "quantity": "30"}
+    line = to_document(DeliveryNote, {"lines": [row]}, text).lines[0]
+    assert line.description == (name if kept else None)

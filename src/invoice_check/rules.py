@@ -55,6 +55,19 @@ def _key(text: str) -> str:
     return re.sub(r"[\W_]+", "", text).casefold()
 
 
+def _same_start(left: str, right: str) -> bool:
+    """A delivery note often cuts a long name short: "Example Paper" for "Example Paper House".
+
+    The order still has to show the full name, and the order and delivery numbers must match.
+    """
+    for cut, full in ((left, right), (right, left)):
+        start = re.sub(r"\s*(?:…|\.\.\.)$", "", cut)
+        if start != cut and len(start) >= 8 and full.casefold().startswith(start.casefold()):
+            return True
+    short, long = sorted((re.findall(r"\w+", x.casefold()) for x in (left, right)), key=len)
+    return len(short) >= 2 and long[: len(short)] == short
+
+
 def _name(line) -> str:
     return " ".join((line.description or "").casefold().split())
 
@@ -100,6 +113,8 @@ def _unreadable(name: str, document: Invoice | PurchaseOrder | DeliveryNote) -> 
         for field, value in part:
             if field == "code" and not _code(part) and _name(part):
                 continue  # the name is enough
+            if field == "description" and not _name(part) and _code(part):
+                continue  # so is the code
             label = prefix + field.replace("_", " ")
             if value is None or (isinstance(value, str) and not _key(value)):
                 yield issue(f"{label} is missing")
@@ -151,10 +166,11 @@ def _wrong_documents(
         ("order number", invoice.po_number, "purchase order", order.number),
         ("delivery number", invoice.delivery_number, "delivery note", delivery.number),
         ("supplier", invoice.supplier, "purchase order", order.supplier),
-        ("supplier", invoice.supplier, "delivery note", delivery.supplier),
         ("currency", invoice.currency, "purchase order", order.currency),
         ("order number", order.number, "delivery note", delivery.po_number),
     ]
+    if not _same_start(invoice.supplier, delivery.supplier):
+        pairs.append(("supplier", invoice.supplier, "delivery note", delivery.supplier))
     for field, left, document, right in pairs:
         if _key(left) != _key(right):
             yield Issue(

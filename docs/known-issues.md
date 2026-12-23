@@ -1,7 +1,13 @@
 # Known issues and limits
 
 - Values from a scan or photo cannot be looked up in the text, so those bills always need a person.
-- Scans were tested on ten fake ones only, and not on handwriting or creased paper.
+- Freight has no field of its own. A bill with a delivery charge goes to review as a wrong total, even
+  when the order allows the charge.
+- If a delivery note shows both "received" and "accepted", the AI copies "received". A text PDF that
+  says rejected, damaged or refused goes to review. A photo always does, but without this reason.
+- An amount that is broken over two lines, like "$1,960.0" and "0" below it, goes to review.
+- Word files cannot be uploaded. Save them as PDF first.
+- Own fake scans: ten. Outside papers with stamps and handwriting: 66, see `docs/accuracy.md`.
 - Quantities can have three decimals, but not a unit in the same cell. "2.5 kg" goes to review.
 - Items are matched by code, or by the exact name when there is no code. "Blue pen" and "Pen, blue"
   are two items, so such a bill goes to review.

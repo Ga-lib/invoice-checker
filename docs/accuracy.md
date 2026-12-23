@@ -17,3 +17,27 @@ Model: `gemini-3.5-flash-lite`. The scans were read by `gemini-3.1-flash-lite`.
 - `data/holdout` was made after that fix and was not used to tune anything. It has the same layouts
   and items as `data/samples`, so a perfect score here does not promise one on real bills.
 - Ten scans is a small test. In the app, a scan or photo always goes to a person.
+
+## Papers made by someone else
+
+66 cases from the test part of
+[Three-Way Matching Benchmark](https://huggingface.co/datasets/DevLCodes/three-way-matching-dataset)
+(DevLCodes, MIT license). They are made up too, but in other layouts, with stamps, handwriting and
+tilted scans. Word files were turned into PDFs first. Read by `gemini-3.1-flash-lite`.
+
+| | First 33 cases | 33 new cases |
+|---|---|---|
+| Item codes, quantities and prices read correctly | 822 of 825 | 814 of 817 |
+| Used for | finding problems | checking the fixes |
+
+The first run showed that the app threw away amounts with a sign, like "$22.50". Every bill went to
+review as unreadable. After the fix, on the 33 new cases:
+
+- 14 of 24 bad bills were stopped with the right reason. 7 were stopped as unreadable, because an
+  amount was broken over two lines. The other 3 had damaged goods, and the rules missed that. Each
+  still went to a person, because one paper was a photo or the total was off. The rule for damaged
+  goods was added afterwards, so it is not tested on new cases yet.
+- Only 1 of 9 good bills passed all rules. 5 were stopped for a freight charge and 3 as unreadable.
+
+So the reading works on other layouts, but the rules still stop too many good bills. The next steps
+are a freight field and the accepted quantity.
