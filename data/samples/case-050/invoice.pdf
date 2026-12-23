@@ -1,0 +1,199 @@
+%PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R /F3 4 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+>>
+endobj
+5 0 obj
+<<
+/Contents 9 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 8 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+6 0 obj
+<<
+/PageMode /UseNone /Pages 8 0 R /Type /Catalog
+>>
+endobj
+7 0 obj
+<<
+/Author (\(anonymous\)) /CreationDate (D:20000101000000+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20000101000000+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (Invoice) /Trapped /False
+>>
+endobj
+8 0 obj
+<<
+/Count 1 /Kids [ 5 0 R ] /Type /Pages
+>>
+endobj
+9 0 obj
+<<
+/Length 3050
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 78 741.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 18 Tf 22 TL 182.6298 0 Td (INVOICE) Tj T* -182.6298 0 Td ET
+Q
+Q
+q
+1 0 0 1 78 681.8898 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 6 41 Tm (Bill No) Tj T* ET
+BT 1 0 0 1 61.9 41 Tm (inv 4334) Tj T* ET
+BT 1 0 0 1 178.93 41 Tm (Date) Tj T* ET
+BT 1 0 0 1 240.39 41 Tm (2026-10-21) Tj T* ET
+BT 1 0 0 1 6 23 Tm (Order Ref) Tj T* ET
+BT 1 0 0 1 61.9 23 Tm (PO-2634) Tj T* ET
+BT 1 0 0 1 178.93 23 Tm (Challan No) Tj T* ET
+BT 1 0 0 1 240.39 23 Tm (DN-7134) Tj T* ET
+BT 1 0 0 1 6 5 Tm (Supplier) Tj T* ET
+BT 1 0 0 1 61.9 5 Tm (Example Clean Traders) Tj T* ET
+BT 1 0 0 1 178.93 5 Tm (Currency) Tj T* ET
+BT 1 0 0 1 240.39 5 Tm (BDT) Tj T* ET
+q
+Q
+Q
+Q
+q
+1 0 0 1 78 667.8898 cm
+Q
+q
+1 0 0 1 145.6378 541.8898 cm
+q
+1 1 1 rg
+n 0 126 304 -18 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 6 113 Tm (Code) Tj T* ET
+BT 1 0 0 1 55.22 113 Tm (Item) Tj T* ET
+BT 1 0 0 1 171.73 113 Tm (Qty) Tj T* ET
+BT 1 0 0 1 199.29 113 Tm (Unit price) Tj T* ET
+BT 1 0 0 1 263.54 113 Tm (Amount) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 6 95 Tm (PEN-BL) Tj T* ET
+BT 1 0 0 1 55.22 95 Tm (Ball pen blue, box of 12) Tj T* ET
+BT 1 0 0 1 181.73 95 Tm (7) Tj T* ET
+BT 1 0 0 1 210.94 95 Tm (144.50) Tj T* ET
+BT 1 0 0 1 259.08 95 Tm (1,011.50) Tj T* ET
+BT 1 0 0 1 6 77 Tm (SCR-ST) Tj T* ET
+BT 1 0 0 1 55.22 77 Tm (Screwdriver set) Tj T* ET
+BT 1 0 0 1 176.17 77 Tm (24) Tj T* ET
+BT 1 0 0 1 210.94 77 Tm (950.00) Tj T* ET
+BT 1 0 0 1 253.52 77 Tm (22,800.00) Tj T* ET
+BT 1 0 0 1 6 59 Tm (INK-BK) Tj T* ET
+BT 1 0 0 1 55.22 59 Tm (Printer ink black) Tj T* ET
+BT 1 0 0 1 181.73 59 Tm (7) Tj T* ET
+BT 1 0 0 1 202.6 59 Tm (1,180.00) Tj T* ET
+BT 1 0 0 1 259.08 59 Tm (8,260.00) Tj T* ET
+BT 1 0 0 1 6 41 Tm (BOX-M) Tj T* ET
+BT 1 0 0 1 55.22 41 Tm (Carton box, medium) Tj T* ET
+BT 1 0 0 1 176.17 41 Tm (52) Tj T* ET
+BT 1 0 0 1 216.5 41 Tm (38.25) Tj T* ET
+BT 1 0 0 1 259.08 41 Tm (1,989.00) Tj T* ET
+BT 1 0 0 1 6 23 Tm (CBL-3M) Tj T* ET
+BT 1 0 0 1 55.22 23 Tm (Extension cable 3 m) Tj T* ET
+BT 1 0 0 1 176.17 23 Tm (42) Tj T* ET
+BT 1 0 0 1 210.94 23 Tm (640.00) Tj T* ET
+BT 1 0 0 1 253.52 23 Tm (26,880.00) Tj T* ET
+BT 1 0 0 1 6 5 Tm (LED-12) Tj T* ET
+BT 1 0 0 1 55.22 5 Tm (LED bulb 12 W) Tj T* ET
+BT 1 0 0 1 176.17 5 Tm (47) Tj T* ET
+BT 1 0 0 1 210.94 5 Tm (275.00) Tj T* ET
+BT 1 0 0 1 253.52 5 Tm (12,925.00) Tj T* ET
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.4 w
+n 0 108 m 304 108 l S
+n 0 90 m 304 90 l S
+n 0 72 m 304 72 l S
+n 0 54 m 304 54 l S
+n 0 36 m 304 36 l S
+n 0 18 m 304 18 l S
+n 0 0 m 304 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 78 531.8898 cm
+Q
+q
+1 0 0 1 394.3256 477.8898 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 6 41 Tm (Subtotal) Tj T* ET
+BT 1 0 0 1 72.47 41 Tm (73,865.50) Tj T* ET
+BT 1 0 0 1 6 23 Tm (VAT 5%) Tj T* ET
+BT 1 0 0 1 78.03 23 Tm (3,693.28) Tj T* ET
+BT 1 0 0 1 6 5 Tm (Net Payable) Tj T* ET
+BT 1 0 0 1 72.47 5 Tm (77,558.78) Tj T* ET
+q
+Q
+Q
+Q
+q
+1 0 0 1 78 453.8898 cm
+Q
+q
+1 0 0 1 78 435.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F3 10 Tf 12 TL (Sample document with made-up data. Not a real bill.) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000061 00000 n 
+0000000112 00000 n 
+0000000219 00000 n 
+0000000331 00000 n 
+0000000446 00000 n 
+0000000649 00000 n 
+0000000717 00000 n 
+0000000991 00000 n 
+0000001050 00000 n 
+trailer
+<<
+/ID 
+[<573b1111b86434d2c875a70f6a72f6fe><573b1111b86434d2c875a70f6a72f6fe>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 7 0 R
+/Root 6 0 R
+/Size 10
+>>
+startxref
+4151
+%%EOF

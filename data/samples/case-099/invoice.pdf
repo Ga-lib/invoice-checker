@@ -1,0 +1,187 @@
+%PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R /F3 4 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+>>
+endobj
+5 0 obj
+<<
+/Contents 9 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 8 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+6 0 obj
+<<
+/PageMode /UseNone /Pages 8 0 R /Type /Catalog
+>>
+endobj
+7 0 obj
+<<
+/Author (\(anonymous\)) /CreationDate (D:20000101000000+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20000101000000+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (Invoice) /Trapped /False
+>>
+endobj
+8 0 obj
+<<
+/Count 1 /Kids [ 5 0 R ] /Type /Pages
+>>
+endobj
+9 0 obj
+<<
+/Length 2458
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 78 741.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 18 Tf 22 TL 182.6298 0 Td (INVOICE) Tj T* -182.6298 0 Td ET
+Q
+Q
+q
+1 0 0 1 78 627.8898 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 6 95 Tm (Invoice #) Tj T* ET
+BT 1 0 0 1 67.46 95 Tm (INV-4399) Tj T* ET
+BT 1 0 0 1 6 77 Tm (Date) Tj T* ET
+BT 1 0 0 1 67.46 77 Tm (2026-12-09) Tj T* ET
+BT 1 0 0 1 6 59 Tm (Your Order) Tj T* ET
+BT 1 0 0 1 67.46 59 Tm (PO-2699) Tj T* ET
+BT 1 0 0 1 6 41 Tm (DN) Tj T* ET
+BT 1 0 0 1 67.46 41 Tm (DN-7199) Tj T* ET
+BT 1 0 0 1 6 23 Tm (Supplier) Tj T* ET
+BT 1 0 0 1 67.46 23 Tm (Example Paper House) Tj T* ET
+BT 1 0 0 1 6 5 Tm (Currency) Tj T* ET
+BT 1 0 0 1 67.46 5 Tm (BDT) Tj T* ET
+q
+Q
+Q
+Q
+q
+1 0 0 1 78 613.8898 cm
+Q
+q
+1 0 0 1 148.9678 541.8898 cm
+q
+.866667 .866667 .866667 rg
+n 0 72 297.34 -18 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 6 59 Tm (Code) Tj T* ET
+BT 1 0 0 1 54.12 59 Tm (Item) Tj T* ET
+BT 1 0 0 1 170.63 59 Tm (Qty) Tj T* ET
+BT 1 0 0 1 198.19 59 Tm (Unit price) Tj T* ET
+BT 1 0 0 1 256.88 59 Tm (Amount) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 6 41 Tm (BOX-M) Tj T* ET
+BT 1 0 0 1 54.12 41 Tm (Carton box, medium) Tj T* ET
+BT 1 0 0 1 175.07 41 Tm (17) Tj T* ET
+BT 1 0 0 1 215.4 41 Tm (38.25) Tj T* ET
+BT 1 0 0 1 260.76 41 Tm (650.25) Tj T* ET
+BT 1 0 0 1 6 23 Tm (GLV-L) Tj T* ET
+BT 1 0 0 1 54.12 23 Tm (Work gloves, large) Tj T* ET
+BT 1 0 0 1 175.07 23 Tm (50) Tj T* ET
+BT 1 0 0 1 209.84 23 Tm (180.25) Tj T* ET
+BT 1 0 0 1 252.42 23 Tm (9,012.50) Tj T* ET
+BT 1 0 0 1 6 5 Tm (PEN-BL) Tj T* ET
+BT 1 0 0 1 54.12 5 Tm (Ball pen blue, box of 12) Tj T* ET
+BT 1 0 0 1 175.07 5 Tm (39) Tj T* ET
+BT 1 0 0 1 209.84 5 Tm (144.50) Tj T* ET
+BT 1 0 0 1 252.42 5 Tm (5,635.50) Tj T* ET
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.4 w
+n 0 54 m 297.34 54 l S
+n 0 36 m 297.34 36 l S
+n 0 18 m 297.34 18 l S
+n 0 0 m 297.34 0 l S
+0 0 0 RG
+.8 w
+n 0 72 m 297.34 72 l S
+n 0 0 m 297.34 0 l S
+n 0 0 m 0 72 l S
+n 297.34 0 m 297.34 72 l S
+Q
+Q
+Q
+q
+1 0 0 1 78 531.8898 cm
+Q
+q
+1 0 0 1 393.2156 477.8898 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 6 41 Tm (Subtotal) Tj T* ET
+BT 1 0 0 1 73.58 41 Tm (15,298.25) Tj T* ET
+BT 1 0 0 1 6 23 Tm (VAT 15%) Tj T* ET
+BT 1 0 0 1 79.14 23 Tm (2,294.74) Tj T* ET
+BT 1 0 0 1 6 5 Tm (Amount Due) Tj T* ET
+BT 1 0 0 1 73.58 5 Tm (17,592.99) Tj T* ET
+q
+Q
+Q
+Q
+q
+1 0 0 1 78 453.8898 cm
+Q
+q
+1 0 0 1 78 435.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F3 10 Tf 12 TL (Sample document with made-up data. Not a real bill.) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000061 00000 n 
+0000000112 00000 n 
+0000000219 00000 n 
+0000000331 00000 n 
+0000000446 00000 n 
+0000000649 00000 n 
+0000000717 00000 n 
+0000000991 00000 n 
+0000001050 00000 n 
+trailer
+<<
+/ID 
+[<573b1111b86434d2c875a70f6a72f6fe><573b1111b86434d2c875a70f6a72f6fe>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 7 0 R
+/Root 6 0 R
+/Size 10
+>>
+startxref
+3559
+%%EOF

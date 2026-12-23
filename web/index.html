@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Invoice check: check the bill before you pay it</title>
+    <meta name="description" content="Compares a supplier's bill with your order and the delivery note. Good bills pass. Doubtful ones wait for you, with the reason." />
+    <link rel="canonical" href="https://invoice-check-kutc.onrender.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://invoice-check-kutc.onrender.com/" />
+    <meta property="og:title" content="Check the bill before you pay it" />
+    <meta property="og:description" content="Compares a supplier's bill with your order and the delivery note." />
+    <meta property="og:image" content="https://invoice-check-kutc.onrender.com/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#e9efec" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/app.webmanifest" />
+    <script type="module" src="/src/site.ts"></script>
+  </head>
+  <body>
+    <header class="bar">
+      <a class="brand" href="/"><img src="/icon.svg" alt="" width="36" height="36" />Invoice check</a>
+      <nav aria-label="Main">
+        <a href="#how">How it works</a>
+        <a href="#finds">What it finds</a>
+        <a href="#install">Install</a>
+      </nav>
+      <a class="button" href="/app">Open the app</a>
+    </header>
+
+    <main class="bento">
+      <section class="tile hero">
+        <h1>Check the bill before you pay&nbsp;it</h1>
+        <p>
+          Invoice check compares a supplier’s bill with what you ordered and what arrived. Good
+          bills pass. Doubtful ones wait for you, with the reason.
+        </p>
+        <div class="actions">
+          <a class="button light" href="/app?demo=1">Try it with sample bills</a>
+          <span>Free, no account needed</span>
+        </div>
+      </section>
+
+      <section class="tile try" aria-labelledby="try-title">
+        <h2 id="try-title">Change a number</h2>
+        <p>25 files were ordered at 215.75 each.</p>
+        <div class="step delivery">
+          <span id="l-arrived">Arrived</span>
+          <button class="round" data-change="arrived" data-by="-1" aria-label="One fewer arrived">−</button>
+          <output id="arrived" aria-labelledby="l-arrived">18</output>
+          <button class="round" data-change="arrived" data-by="1" aria-label="One more arrived">+</button>
+        </div>
+        <div class="step bill">
+          <span id="l-billed">Billed</span>
+          <button class="round" data-change="billed" data-by="-1" aria-label="One fewer billed">−</button>
+          <output id="billed" aria-labelledby="l-billed">25</output>
+          <button class="round" data-change="billed" data-by="1" aria-label="One more billed">+</button>
+        </div>
+        <div class="step bill">
+          <span id="l-price">Price billed</span>
+          <button class="round" data-change="price" data-by="-100" aria-label="Price 1.00 lower">−</button>
+          <output id="price" aria-labelledby="l-price">215.75</output>
+          <button class="round" data-change="price" data-by="100" aria-label="Price 1.00 higher">+</button>
+        </div>
+        <div class="verdict bad" id="verdict" aria-live="polite">
+          <strong>Needs review</strong>
+          <span>25 billed, 18 delivered. You would pay 1,510.25 too much.</span>
+        </div>
+      </section>
+
+      <section class="tile order" id="how">
+        <h2>What you ordered</h2>
+        <p>The purchase order says which items, how many, and the agreed price.</p>
+        <svg viewBox="0 0 120 70" aria-hidden="true"><path d="M8 12h52M8 28h70M8 44h40M8 60h60" /><path d="M92 12h20M92 28h20M92 44h20M92 60h20" /></svg>
+      </section>
+      <section class="tile delivery">
+        <h2>What arrived</h2>
+        <p>The delivery note says what really came to your door.</p>
+        <svg viewBox="0 0 120 70" aria-hidden="true"><path d="m8 14 6 6 10-12M8 40l6 6 10-12M36 14h60M36 40h44M36 62h50" /><path d="M8 62h12" /></svg>
+      </section>
+      <section class="tile bill">
+        <h2>What they bill</h2>
+        <p>Every line of the bill is compared with the other two papers.</p>
+        <svg viewBox="0 0 120 70" aria-hidden="true"><path d="M8 12h52M8 28h40M8 44h58" /><path d="M92 12h20M92 28h20M92 44h20" /><path class="heavy" d="M70 62h42" /></svg>
+      </section>
+
+      <section class="tile finds" id="finds">
+        <h2>It finds nine kinds of problem</h2>
+        <ul>
+          <li>Price higher than agreed</li>
+          <li>Billed more than delivered</li>
+          <li>Billed more than ordered</li>
+          <li>Item nobody ordered</li>
+          <li>Totals that do not add up</li>
+          <li>Wrong VAT rate</li>
+          <li>The same bill twice</li>
+          <li>Papers that do not match</li>
+          <li>Text it cannot read</li>
+        </ul>
+      </section>
+
+      <section class="tile rule">
+        <h2>AI reads. Plain rules decide.</h2>
+        <p>
+          The AI only copies text from your PDF. It cannot approve anything. If a value is not
+          really printed on the paper, it is dropped and a person looks at it.
+        </p>
+        <ul>
+          <li><b>735.50</b> Printed on the bill. Used</li>
+          <li class="red"><b>753.50</b> Not on the bill. Dropped</li>
+        </ul>
+      </section>
+
+      <section class="tile proof">
+        <p class="figure">0 of 110</p>
+        <h2>bad bills got past it in our tests</h2>
+        <p>
+          We planted mistakes in made-up bills with simple layouts and read them with AI. Real bills
+          are harder, so a person still has the last word.
+        </p>
+      </section>
+
+      <section class="tile history">
+        <h2>Always know who said yes</h2>
+        <ol>
+          <li><b>Uploaded</b> by Rina</li>
+          <li class="red"><b>Sent to review.</b> 25 billed, 18 delivered</li>
+          <li><b>Rejected</b> by Karim. “Asked for a new bill”</li>
+        </ol>
+        <p>Nobody can edit the history in the app. An admin can only delete a whole bill, and that is recorded too.</p>
+      </section>
+
+      <section class="tile install" id="install">
+        <div>
+          <h2>On your phone and your computer</h2>
+          <p id="install-text">
+            Use it in the browser, or install it. It gets its own icon and window, with no app store.
+          </p>
+          <div class="actions">
+            <button id="install-button">Install the app</button>
+            <a class="button plain" href="/app">Use it in the browser</a>
+          </div>
+          <p id="install-help" role="status" hidden></p>
+        </div>
+        <div class="phone" aria-hidden="true">
+          <img src="/icon.svg" alt="" width="64" height="64" />
+          <span>Invoice check</span>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Invoice check is a demo. Use made-up documents only.</p>
+      <a href="/app">Sign in</a>
+    </footer>
+  </body>
+</html>

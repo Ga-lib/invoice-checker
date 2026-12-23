@@ -1,0 +1,61 @@
+# Reads the sample PDFs with Gemini. Started by hand, because the free limit is small.
+# Pushing a branch named measure/... starts it for both folders. measure/scans... reads the ten
+# fake scans with another model, which has its own free limit.
+name: accuracy
+on:
+  push:
+    branches: ["measure/**"]
+  workflow_dispatch:
+    inputs:
+      model:
+        description: Gemini model
+        default: gemini-3.5-flash-lite
+        required: true
+      samples:
+        description: Folder (data/samples or data/holdout)
+        default: data/samples
+        required: true
+      limit:
+        description: Number of cases
+        default: "100"
+        required: true
+permissions:
+  contents: write
+concurrency: accuracy
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      MODEL: ${{ inputs.model || (startsWith(github.ref_name, 'measure/scans') && 'gemini-3.1-flash-lite') || 'gemini-3.5-flash-lite' }}
+      LIMIT: ${{ inputs.limit || '100' }}
+      SAMPLES: ${{ inputs.samples || (startsWith(github.ref_name, 'measure/scans') && 'data/scans') || 'data/holdout data/samples' }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt && pip install -q --no-deps -e .
+      - name: Get answers saved by earlier runs
+        run: |
+          if git fetch -q origin readings; then git checkout -q FETCH_HEAD -- data/readings; fi
+      - name: Read and score
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          set -o pipefail
+          for folder in $SAMPLES; do
+            echo "### $folder" | tee -a "$GITHUB_STEP_SUMMARY"
+            python -m invoice_check.evaluate "$folder" "data/readings/$MODEL.json" \
+              --read "$MODEL" --limit "$LIMIT" | tee -a "$GITHUB_STEP_SUMMARY"
+          done
+      - name: Save the answers on the readings branch
+        if: always()
+        run: |
+          [ -d data/readings ] || exit 0
+          git config user.name "$(git log -1 --format=%an)"
+          git config user.email "$(git log -1 --format=%ae)"
+          git add data/readings
+          git commit -qm "data: save readings from $MODEL" || true
+          git push -f origin HEAD:refs/heads/readings

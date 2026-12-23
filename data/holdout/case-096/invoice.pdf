@@ -1,0 +1,181 @@
+%PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R /F3 4 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+>>
+endobj
+5 0 obj
+<<
+/Contents 9 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 8 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+6 0 obj
+<<
+/PageMode /UseNone /Pages 8 0 R /Type /Catalog
+>>
+endobj
+7 0 obj
+<<
+/Author (\(anonymous\)) /CreationDate (D:20000101000000+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20000101000000+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (Invoice) /Trapped /False
+>>
+endobj
+8 0 obj
+<<
+/Count 1 /Kids [ 5 0 R ] /Type /Pages
+>>
+endobj
+9 0 obj
+<<
+/Length 2213
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 78 741.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 18 Tf 22 TL 182.6298 0 Td (INVOICE) Tj T* -182.6298 0 Td ET
+Q
+Q
+q
+1 0 0 1 78 627.8898 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 6 95 Tm (Invoice #) Tj T* ET
+BT 1 0 0 1 67.46 95 Tm (INV-4396) Tj T* ET
+BT 1 0 0 1 6 77 Tm (Date) Tj T* ET
+BT 1 0 0 1 67.46 77 Tm (2026-12-06) Tj T* ET
+BT 1 0 0 1 6 59 Tm (Your Order) Tj T* ET
+BT 1 0 0 1 67.46 59 Tm (PO-2696) Tj T* ET
+BT 1 0 0 1 6 41 Tm (DN) Tj T* ET
+BT 1 0 0 1 67.46 41 Tm (DN-7196) Tj T* ET
+BT 1 0 0 1 6 23 Tm (Supplier) Tj T* ET
+BT 1 0 0 1 67.46 23 Tm (Example Office Mart) Tj T* ET
+BT 1 0 0 1 6 5 Tm (Currency) Tj T* ET
+BT 1 0 0 1 67.46 5 Tm (BDT) Tj T* ET
+q
+Q
+Q
+Q
+q
+1 0 0 1 78 613.8898 cm
+Q
+q
+1 0 0 1 162.5978 559.8898 cm
+q
+.866667 .866667 .866667 rg
+n 0 54 270.08 -18 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 6 41 Tm (Code) Tj T* ET
+BT 1 0 0 1 54.68 41 Tm (Item) Tj T* ET
+BT 1 0 0 1 137.81 41 Tm (Qty) Tj T* ET
+BT 1 0 0 1 165.37 41 Tm (Unit price) Tj T* ET
+BT 1 0 0 1 229.62 41 Tm (Amount) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 6 23 Tm (SOAP-5) Tj T* ET
+BT 1 0 0 1 54.68 23 Tm (Liquid soap 5 l) Tj T* ET
+BT 1 0 0 1 142.25 23 Tm (46) Tj T* ET
+BT 1 0 0 1 177.02 23 Tm (735.50) Tj T* ET
+BT 1 0 0 1 219.6 23 Tm (33,833.00) Tj T* ET
+BT 1 0 0 1 6 5 Tm (INK-BK) Tj T* ET
+BT 1 0 0 1 54.68 5 Tm (Printer ink black) Tj T* ET
+BT 1 0 0 1 142.25 5 Tm (56) Tj T* ET
+BT 1 0 0 1 168.68 5 Tm (1,180.00) Tj T* ET
+BT 1 0 0 1 219.6 5 Tm (66,080.00) Tj T* ET
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.4 w
+n 0 36 m 270.08 36 l S
+n 0 18 m 270.08 18 l S
+n 0 0 m 270.08 0 l S
+0 0 0 RG
+.8 w
+n 0 54 m 270.08 54 l S
+n 0 0 m 270.08 0 l S
+n 0 0 m 0 54 l S
+n 270.08 0 m 270.08 54 l S
+Q
+Q
+Q
+q
+1 0 0 1 78 549.8898 cm
+Q
+q
+1 0 0 1 393.2156 495.8898 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 6 41 Tm (Subtotal) Tj T* ET
+BT 1 0 0 1 73.58 41 Tm (99,913.00) Tj T* ET
+BT 1 0 0 1 6 23 Tm (VAT 0%) Tj T* ET
+BT 1 0 0 1 98.6 23 Tm (0.00) Tj T* ET
+BT 1 0 0 1 6 5 Tm (Amount Due) Tj T* ET
+BT 1 0 0 1 73.58 5 Tm (99,913.00) Tj T* ET
+q
+Q
+Q
+Q
+q
+1 0 0 1 78 471.8898 cm
+Q
+q
+1 0 0 1 78 453.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F3 10 Tf 12 TL (Sample document with made-up data. Not a real bill.) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000061 00000 n 
+0000000112 00000 n 
+0000000219 00000 n 
+0000000331 00000 n 
+0000000446 00000 n 
+0000000649 00000 n 
+0000000717 00000 n 
+0000000991 00000 n 
+0000001050 00000 n 
+trailer
+<<
+/ID 
+[<573b1111b86434d2c875a70f6a72f6fe><573b1111b86434d2c875a70f6a72f6fe>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 7 0 R
+/Root 6 0 R
+/Size 10
+>>
+startxref
+3314
+%%EOF

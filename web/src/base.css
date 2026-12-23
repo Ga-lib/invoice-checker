@@ -1,0 +1,125 @@
+/* Shared by the website and the app.
+   Each paper has one colour everywhere: order blue, delivery yellow, bill lilac.
+   Red only means a mistake. */
+@import "@fontsource-variable/bricolage-grotesque/wght.css";
+@import "@fontsource-variable/instrument-sans/index.css";
+
+:root {
+  --ground: #e9efec;
+  --card: #fdfefd;
+  --ink: #10312c;
+  --soft: #4c635e;
+  --line: #d2ddd8;
+  --order: #a9d8f5;
+  --delivery: #ffd95c;
+  --bill: #cdbbff;
+  --good: #1f8a70;
+  --good-ink: #0d6650;
+  --good-wash: #d3f0e5;
+  --bad: #d93a26;
+  --bad-ink: #ae2614;
+  --bad-wash: #ffe3dd;
+  --big: 1.75rem;
+  --small: 0.875rem;
+  --head: "Bricolage Grotesque Variable", sans-serif;
+  color: var(--ink);
+  background: var(--ground);
+  font: 400 1rem/1.5 "Instrument Sans Variable", sans-serif;
+  scroll-padding: 6rem 0;
+  /* Android draws a blue box over anything you tap. The press effect below replaces it. */
+  -webkit-tap-highlight-color: transparent;
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+h1,
+h2,
+h3,
+p,
+ul,
+ol,
+dl,
+dd {
+  margin: 0;
+  padding: 0;
+}
+ul,
+ol {
+  list-style: none;
+}
+h1,
+h2,
+h3 {
+  font-family: var(--head);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+a {
+  color: inherit;
+}
+svg {
+  flex: none;
+}
+:focus-visible {
+  outline: 3px solid #1b63d8;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 2px #fff;
+}
+button,
+.button {
+  display: inline-flex;
+  gap: 0.5rem;
+  align-items: center;
+  justify-content: center;
+  min-height: 3rem;
+  padding: 0.5rem 1.25rem;
+  font: 600 1rem/1.2 "Instrument Sans Variable", sans-serif;
+  color: #fff;
+  text-decoration: none;
+  white-space: nowrap;
+  background: var(--ink);
+  border: 0;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: transform 0.15s;
+}
+button:active:not(:disabled),
+.button:active {
+  transform: scale(0.97);
+}
+a:active,
+label:active {
+  opacity: 0.7;
+}
+button:hover:not(:disabled),
+.button:hover {
+  background: #1d4b43;
+}
+button.plain,
+.button.plain {
+  color: var(--ink);
+  background: var(--ground);
+}
+button.plain:hover:not(:disabled),
+.button.plain:hover {
+  background: var(--line);
+}
+button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

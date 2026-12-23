@@ -1,0 +1,69 @@
+name: tests
+on:
+  push:
+    branches-ignore: [readings, "measure/**"]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_PASSWORD: postgres
+        ports: ["5432:5432"]
+        options: --health-cmd pg_isready --health-interval 2s --health-retries 15
+    env:
+      TEST_DATABASE_URL: postgresql://postgres:postgres@localhost:5432/postgres
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt && pip install --no-deps -e .
+      - run: ruff check .
+      - run: ruff format --check .
+      - run: pytest -q
+      - name: Saved samples are up to date
+        run: |
+          python -m invoice_check.samples data/samples
+          python -m invoice_check.samples data/holdout 7
+          git diff --exit-code -- data
+      - name: Accuracy has not dropped
+        # Uses saved answers. After a change to the prompt or the PDF text, run "accuracy" first.
+        run: |
+          python -m invoice_check.evaluate data/holdout data/readings/gemini-3.5-flash-lite.json \
+            --gate 100 | tee -a "$GITHUB_STEP_SUMMARY"
+          python -m invoice_check.evaluate data/samples data/readings/gemini-3.5-flash-lite.json \
+            --gate 72 | tee -a "$GITHUB_STEP_SUMMARY"
+          python -m invoice_check.evaluate data/scans data/readings/gemini-3.1-flash-lite.json \
+            --gate 10 | tee -a "$GITHUB_STEP_SUMMARY"
+  image:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - run: docker build -t invoice-check .
+      - name: Start it and open the demo
+        run: |
+          docker network create net
+          docker run -d --name db --network net -e POSTGRES_PASSWORD=pw postgres:17
+          sleep 8
+          docker run -d --name app --network net -p 8000:8000 -e DEMO=1 -e COOKIE_SECURE=0 \
+            -e DATABASE_URL=postgresql://postgres:pw@db/postgres invoice-check
+          for i in $(seq 20); do curl -fs localhost:8000/api/health && break; sleep 1; done
+          curl -fs localhost:8000/ | grep -q "Invoice check"
+          curl -fs -X POST -d '' -c jar localhost:8000/api/demo
+          sleep 5
+          curl -fs -b jar localhost:8000/api/checks | grep -q '"needs_review":'
+      - name: Click through it like a visitor
+        run: |
+          pip install -q playwright
+          playwright install --with-deps chromium
+          python tests/browser/walk.py http://localhost:8000
+      - if: failure()
+        run: docker logs app

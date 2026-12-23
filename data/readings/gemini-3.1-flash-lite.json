@@ -1,0 +1,1193 @@
+{
+ "10756302efc2ba6a3d9f2b98fcd77cbedc62b6a6d41dfc1e0ee8ca923c4eaa46": {
+  "answer": {
+   "lines": [
+    {
+     "code": "TAP-CL",
+     "description": "Packing tape, clear",
+     "quantity": "51"
+    },
+    {
+     "code": "GLV-L",
+     "description": "Work gloves, large",
+     "quantity": "49"
+    },
+    {
+     "code": "PEN-BL",
+     "description": "Ball pen blue, box of 12",
+     "quantity": "24"
+    },
+    {
+     "code": "PPR-A4",
+     "description": "A4 paper 80 gsm, ream",
+     "quantity": "46"
+    }
+   ],
+   "number": "DN-7101",
+   "po_number": "PO-2601",
+   "supplier": "Example Paper House"
+  },
+  "input_tokens": 635,
+  "output_tokens": 209
+ },
+ "1d5b2368b4cc8582d6301b37928c7082fb2927eede09ec51db03074f7b0f601f": {
+  "answer": {
+   "currency": "BDT",
+   "date": "2026-09-08",
+   "delivery_number": "DN-7107",
+   "lines": [
+    {
+     "code": "INK-BK",
+     "description": "Printer ink black",
+     "line_total": "5,900.00",
+     "quantity": "5",
+     "unit_price": "1,180.00"
+    },
+    {
+     "code": "PEN-BL",
+     "description": "Ball pen blue, box of 12",
+     "line_total": "5,924.50",
+     "quantity": "41",
+     "unit_price": "144.50"
+    },
+    {
+     "code": "CBL-3M",
+     "description": "Extension cable 3 m",
+     "line_total": "8,960.00",
+     "quantity": "14",
+     "unit_price": "640.00"
+    },
+    {
+     "code": "PPR-A4",
+     "description": "A4 paper 80 gsm, ream",
+     "line_total": "20,280.00",
+     "quantity": "39",
+     "unit_price": "520.00"
+    },
+    {
+     "code": "GLV-L",
+     "description": "Work gloves, large",
+     "line_total": "180.25",
+     "quantity": "1",
+     "unit_price": "180.25"
+    },
+    {
+     "code": "GLV-L",
+     "description": "Work gloves, large",
+     "line_total": "1,802.50",
+     "quantity": "10",
+     "unit_price": "180.25"
+    }
+   ],
+   "number": "INV-4307",
+   "po_number": "PO-2607",
+   "subtotal": "43,047.25",
+   "supplier": "Example Paper House",
+   "total": "45,199.61",
+   "vat": "2,152.36",
+   "vat_rate": "5%"
+  },
+  "input_tokens": 634,
+  "output_tokens": 573
+ },
+ "269170d25c66f7cf06ab01a2ec4f8770c5df5475102030c626f461bd824672f1": {
+  "answer": {
+   "currency": "BDT",
+   "lines": [
+    {
+     "code": "TAP-CL",
+     "description": "Packing tape, clear",
+     "quantity": "52",
+     "unit_price": "89.90"
+    },
+    {
+     "code": "LED-12",
+     "description": "LED bulb 12 W",
+     "quantity": "26",
+     "unit_price": "275.00"
+    },
+    {
+     "code": "PEN-BL",
+     "description": "Ball pen blue, box of 12",
+     "quantity": "52",
+     "unit_price": "144.50"
+    },
+    {
+     "code": "INK-BK",
+     "description": "Printer ink black",
+     "quantity": "21",
+     "unit_price": "1,180.00"
+    },
+    {
+     "code": "TIS-BX",
+     "description": "Tissue box",
+     "quantity": "35",
+     "unit_price": "65.00"
+    }
+   ],
+   "number": "PO-2610",
+   "supplier": "Example Packaging Works",
+   "vat_rate": "15%"
+  },
+  "input_tokens": 635,
+  "output_tokens": 315
+ },
+ "2eff4c331a7e1cfc85df6860522391b4f0795c845ccdc4231012616f676f015c": {
+  "answer": {
+   "lines": [
+    {
+     "code": "GLV-L",
+     "description": "Work gloves, large",
+     "quantity": "30"
+    },
+    {
+     "code": "SOAP-5",
+     "description": "Liquid soap 5 l",
+     "quantity": "11"
+    },
+    {
+     "code": "BOX-M",
+     "description": "Carton box, medium",
+     "quantity": "35"
+    },
+    {
+     "code": "TIS-BX",
+     "description": "Tissue box",
+     "quantity": "45"
+    },
+    {
+     "code": "SCR-ST",
+     "description": "Screwdriver set",
+     "quantity": "30"
+    }
+   ],
+   "number": "DN-7106",
+   "po_number": "PO-2606",
+   "supplier": "Example Hardware Point"
+  },
+  "input_tokens": 635,
+  "output_tokens": 233
+ },
+ "30718300ce1f87649b05a36ba3e6f24664d2e95aa0f807a55197f55ee2fe58ff": {
+  "answer": {
+   "currency": "BDT",
+   "lines": [
+    {
+     "code": "GLV-L",
+     "description": "Work gloves, large",
+     "quantity": "10",
+     "unit_price": "180.25"
+    },
+    {
+     "code": "BOX-M",
+     "description": "Carton box, medium",
+     "quantity": "16",
+     "unit_price": "38.25"
+    },
+    {
+     "code": "FIL-LG",
+     "description": "Lever arch file",
+     "quantity": "14",
+     "unit_price": "215.75"
+    },
+    {
+     "code": "INK-BK",
+     "description": "Printer ink black",
+     "quantity": "19",
+     "unit_price": "1,180.00"
+    }
+   ],
+   "number": "PO-2604",
+   "supplier": "Example Hardware Point",
+   "vat_rate": "15%"
+  },
+  "input_tokens": 635,
+  "output_tokens": 259
+ },
+ "30da8b3d1096731ec0e5e352aa3e3ede66364163f453a58463a9f1e77dc1e03c": {
+  "answer": {
+   "currency": "BDT",
+   "lines": [
+    {
+     "code": "PPR-A4",
+     "description": "A4 paper 80 gsm, ream",
+     "quantity": "44",
+     "unit_price": "520.00"
+    },
+    {
+     "code": "TAP-CL",
+     "description": "Packing tape, clear",
+     "quantity": "12",
+     "unit_price": "89.90"
+    },
+    {
+     "code": "CBL-3M",
+     "description": "Extension cable 3 m",
+     "quantity": "36",
+     "unit_price": "640.00"
+    },
+    {
+     "code": "INK-BK",
+     "description": "Printer ink black",
+     "quantity": "8",
+     "unit_price": "1,180.00"
+    }
+   ],
+   "number": "PO-2602",
+   "supplier": "Example Hardware Point",
+   "vat_rate": "15%"
+  },
+  "input_tokens": 635,
+  "output_tokens": 269
+ },
+ "3338e4bb429f527a399c256c151d334d1d91a06523e9f5225ca4ce0b5947f6a2": {
+  "answer": {
+   "lines": [
+    {
+     "code": "TAP-CL",
+     "description": "Packing tape, clear",
+     "quantity": "51"
+    },
+    {
+     "code": "GLV-L",
+     "description": "Work gloves, large",
+     "quantity": "49"
+    },
+    {
+     "code": "PEN-BL",
+     "description": "Ball pen blue, box of 12",
+     "quantity": "24"
+    },
+    {
+     "code": "PPR-A4",
+     "description": "A4 paper 80 gsm, ream",
+     "quantity": "46"
+    }
+   ],
+   "number": "DN-7101",
+   "po_number": "PO-2601",
+   "supplier": "Example Paper House"
+  },
+  "input_tokens": 635,
+  "output_tokens": 209
+ },
+ "3a4f86de59bb109bc0ad4fdcef30d10ea4289d309d9eb5c7dcfc420d2b893903": {
+  "answer": {
+   "currency": "BDT",
+   "lines": [
+    {
+     "code": "INK-BK",
+     "description": "Printer ink black",
+     "quantity": "5",
+     "unit_price": "1,180.00"
+    },
+    {
+     "code": "PEN-BL",
+     "description": "Ball pen blue, box of 12",
+     "quantity": "41",
+     "unit_price": "144.50"
+    },
+    {
+     "code": "CBL-3M",
+     "description": "Extension cable 3 m",
+     "quantity": "14",
+     "unit_price": "640.00"
+    },
+    {
+     "code": "PPR-A4",
+     "description": "A4 paper 80 gsm, ream",
+     "quantity": "39",
+     "unit_price": "520.00"
+    },
+    {
+     "code": "GLV-L",
+     "description": "Work gloves, large",
+     "quantity": "11",
+     "unit_price": "180.25"
+    }
+   ],
+   "number": "PO-2607",
+   "supplier": "Example Paper House",
+   "vat_rate": "5%"
+  },
+  "input_tokens": 635,
+  "output_tokens": 326
+ },
+ "3ba08ce7efd08cc303f7699a11d5884ff793729dbcc3ddbc77e9bd4fd4d65c5d": {
+  "answer": {
+   "currency": "BDT",
+   "date": "2026-09-04",
+   "delivery_number": "DN-7103",
+   "lines": [
+    {
+     "code": "BOX-M",
+     "description": "Carton box, medium",
+     "line_total": "1,147.50",
+     "quantity": "30",
+     "unit_price": "38.25"
+    },
+    {
+     "code": "TAP-CL",
+     "description": "Packing tape, clear",
+     "line_total": "3,596.00",
+     "quantity": "40",
+     "unit_price": "89.90"
+    },
+    {
+     "code": "PEN-BL",
+     "description": "Ball pen blue, box of 12",
+     "line_total": "3,179.00",
+     "quantity": "22",
+     "unit_price": "144.50"
+    },
+    {
+     "code": "INK-BK",
+     "description": "Printer ink black",
+     "line_total": "15,353.00",
+     "quantity": "13",
+     "unit_price": "1,181.00"
+    },
+    {
+     "code": "GLV-L",
+     "description": "Work gloves, large",
+     "line_total": "10,274.25",
+     "quantity": "57",
+     "unit_price": "180.25"
+    }
+   ],
+   "number": "INV-4303",
+   "po_number": "PO-2603",
+   "subtotal": "33,549.75",
+   "supplier": "Example Hardware Point",
+   "total": "35,227.24",
+   "vat": "1,677.49",
+   "vat_rate": "5%"
+  },
+  "input_tokens": 634,
+  "output_tokens": 497
+ },
+ "4506d5347ea01512f1be4d28bcce80438a568f8cb12bd3d3ba28e7307f85a836": {
+  "answer": {
+   "currency": "BDT",
+   "date": "2026-09-11",
+   "delivery_number": "DN-7110",
+   "lines": [
+    {
+     "code": "TAP-CL",
+     "description": "Packing tape, clear",
+     "line_total": "4,674.80",
+     "quantity": "52",
+     "unit_price": "89.90"
+    },
+    {
+     "code": "LED-12",
+     "description": "LED bulb 12 W",
+     "line_total": "7,150.00",
+     "quantity": "26",
+     "unit_price": "275.00"
+    },
+    {
+     "code": "PEN-BL",
+     "description": "Ball pen blue, box of 12",
+     "line_total": "7,514.00",
+     "quantity": "52",
+     "unit_price": "144.50"
+    },
+    {
+     "code": "INK-BK",
+     "description": "Printer ink black",
+     "line_total": "24,780.00",
+     "quantity": "21",
+     "unit_price": "1,180.00"
+    },
+    {
+     "code": "TIS-BX",
+     "description": "Tissue box",
+     "line_total": "2,275.00",
+     "quantity": "35",
+     "unit_price": "65.00"
+    }
+   ],
+   "number": "INV-4310",
+   "po_number": "PO-2610",
+   "subtotal": "46,393.80",
+   "supplier": "Example Packaging Works",
+   "total": "53,352.87",
+   "vat": "6,959.07",
+   "vat_rate": "15%"
+  },
+  "input_tokens": 634,
+  "output_tokens": 497
+ },
+ "4cb127caa7eb7009316d420ccb81c346311571c42b29bee4e16d96dc77494bf7": {
+  "answer": {
+   "currency": "BDT",
+   "date": "2026-09-02",
+   "delivery_number": "DN-7101",
+   "lines": [
+    {
+     "code": "TAP-CL",
+     "description": "Packing tape, clear",
+     "line_total": "4,584.90",
+     "quantity": "51",
+     "unit_price": "89.90"
+    },
+    {
+     "code": "GLV-L",
+     "description": "Work gloves, large",
+     "line_total": "8,832.25",
+     "quantity": "49",
+     "unit_price": "180.25"
+    },
+    {
+     "code": "PEN-BL",
+     "description": "Ball pen blue, box of 12",
+     "line_total": "3,468.00",
+     "quantity": "24",
+     "unit_price": "144.50"
+    },
+    {
+     "code": "PPR-A4",
+     "description": "A4 paper 80 gsm, ream",
+     "line_total": "23,920.00",
+     "quantity": "46",
+     "unit_price": "520.00"
+    }
+   ],
+   "number": "INV-4301",
+   "po_number": "PO-2601",
+   "subtotal": "40,805.15",
+   "supplier": "Example Paper House",
+   "total": "40,805.15",
+   "vat": "0.00",
+   "vat_rate": "0%"
+  },
+  "input_tokens": 634,
+  "output_tokens": 431
+ },
+ "4decd51ebc9c01e84aa52203a55328587bfe73646492f285c37c62e07cbd293f": {
+  "answer": {
+   "lines": [
+    {
+     "code": "PPR-A4",
+     "description": "A4 paper 80 gsm, ream",
+     "quantity": "14"
+    },
+    {
+     "code": "TAP-CL",
+     "description": "Packing tape, clear",
+     "quantity": "12"
+    },
+    {
+     "code": "CBL-3M",
+     "description": "Extension cable 3 m",
+     "quantity": "36"
+    },
+    {
+     "code": "INK-BK",
+     "description": "Printer ink black",
+     "quantity": "8"
+    }
+   ],
+   "number": "DN-7102",
+   "po_number": "PO-2602",
+   "supplier": "Example Hardware Point"
+  },
+  "input_tokens": 635,
+  "output_tokens": 205
+ },
+ "54efd3682d08eeac83789373759a86e118fbb0c5885e16bd1a5c9e7fd6139434": {
+  "answer": {
+   "lines": [
+    {
+     "code": "INK-BK",
+     "description": "Printer ink black",
+     "quantity": "5"
+    },
+    {
+     "code": "PEN-BL",
+     "description": "Ball pen blue, box of 12",
+     "quantity": "41"
+    },
+    {
+     "code": "CBL-3M",
+     "description": "Extension cable 3 m",
+     "quantity": "14"
+    },
+    {
+     "code": "PPR-A4",
+     "description": "A4 paper 80 gsm, ream",
+     "quantity": "39"
+    },
+    {
+     "code": "GLV-L",
+     "description": "Work gloves, large",
+     "quantity": "11"
+    }
+   ],
+   "number": "DN-7107",
+   "po_number": "PO-2607",
+   "supplier": "Example Paper House"
+  },
+  "input_tokens": 635,
+  "output_tokens": 246
+ },
+ "6e4735f94f6339aa42471517d88b552a896261532d9e8962790c2251cbd68ffb": {
+  "answer": {
+   "lines": [
+    {
+     "code": "LED-12",
+     "description": "LED bulb 12 W",
+     "quantity": "39"
+    },
+    {
+     "code": "PPR-A4",
+     "description": "A4 paper 80 gsm, ream",
+     "quantity": "28"
+    },
+    {
+     "code": "INK-BK",
+     "description": "Printer ink black",
+     "quantity": "44"
+    },
+    {
+     "code": "BOX-M",
+     "description": "Carton box, medium",
+     "quantity": "41"
+    }
+   ],
+   "number": "DN-7105",
+   "po_number": "PO-2605",
+   "supplier": "Example Packaging Works"
+  },
+  "input_tokens": 635,
+  "output_tokens": 206
+ },
+ "717dcda70778015f6b21855bc5c925bbfe31f6de627349e19354d94006ddd71d": {
+  "answer": {
+   "currency": "BDT",
+   "lines": [
+    {
+     "code": "BOX-M",
+     "description": "Carton box, medium",
+     "quantity": "30",
+     "unit_price": "38.25"
+    },
+    {
+     "code": "TAP-CL",
+     "description": "Packing tape, clear",
+     "quantity": "40",
+     "unit_price": "89.90"
+    },
+    {
+     "code": "PEN-BL",
+     "description": "Ball pen blue, box of 12",
+     "quantity": "22",
+     "unit_price": "144.50"
+    },
+    {
+     "code": "INK-BK",
+     "description": "Printer ink black",
+     "quantity": "13",
+     "unit_price": "1,180.00"
+    },
+    {
+     "code": "GLV-L",
+     "description": "Work gloves, large",
+     "quantity": "57",
+     "unit_price": "180.25"
+    }
+   ],
+   "number": "PO-2603",
+   "supplier": "Example Hardware Point",
+   "vat_rate": "5%"
+  },
+  "input_tokens": 635,
+  "output_tokens": 314
+ },
+ "7a6806ed1a4ba66a1ec38a24bc5ab96a848db516543d7e9b485331a7782c31a3": {
+  "answer": {
+   "lines": [
+    {
+     "code": "GLV-L",
+     "description": "Work gloves, large",
+     "quantity": "43"
+    },
+    {
+     "code": "LED-12",
+     "description": "LED bulb 12 W",
+     "quantity": "28"
+    },
+    {
+     "code": "CBL-3M",
+     "description": "Extension cable 3 m",
+     "quantity": "35"
+    }
+   ],
+   "number": "DN-7109",
+   "po_number": "PO-2609",
+   "supplier": "Example Office Mart"
+  },
+  "input_tokens": 635,
+  "output_tokens": 165
+ },
+ "87ecdd1a6df6d4b6cc81f068086bf7e2b67e264f4a2c176caad9927a5c491759": {
+  "answer": {
+   "currency": "BDT",
+   "date": "2026-09-10",
+   "delivery_number": "DN-7109",
+   "lines": [
+    {
+     "code": "GLV-L",
+     "description": "Work gloves, large",
+     "line_total": "7,750.75",
+     "quantity": "43",
+     "unit_price": "180.25"
+    },
+    {
+     "code": "LED-12",
+     "description": "LED bulb 12 W",
+     "line_total": "7,700.00",
+     "quantity": "28",
+     "unit_price": "275.00"
+    },
+    {
+     "code": "CBL-3M",
+     "description": "Extension cable 3 m",
+     "line_total": "22,400.00",
+     "quantity": "35",
+     "unit_price": "640.00"
+    }
+   ],
+   "number": "INV-4309",
+   "po_number": "PO-2609",
+   "subtotal": "37,850.75",
+   "supplier": "Example Office Mart",
+   "total": "43,528.37",
+   "vat": "5,677.61",
+   "vat_rate": "15%"
+  },
+  "input_tokens": 634,
+  "output_tokens": 361
+ },
+ "89a2b9f7153ec4602769f99b1e93d9100535e99ea261461a9d17c028c025469f": {
+  "answer": {
+   "currency": "BDT",
+   "date": "2026-09-06",
+   "delivery_number": "DN-7105",
+   "lines": [
+    {
+     "code": "LED-12",
+     "description": "LED bulb 12 W",
+     "line_total": "10,725.00",
+     "quantity": "39",
+     "unit_price": "275.00"
+    },
+    {
+     "code": "PPR-A4",
+     "description": "A4 paper 80 gsm, ream",
+     "line_total": "14,560.00",
+     "quantity": "28",
+     "unit_price": "520.00"
+    },
+    {
+     "code": "INK-BK",
+     "description": "Printer ink black",
+     "line_total": "51,920.00",
+     "quantity": "44",
+     "unit_price": "1,180.00"
+    },
+    {
+     "code": "BOX-M",
+     "description": "Carton box, medium",
+     "line_total": "1,568.25",
+     "quantity": "41",
+     "unit_price": "38.25"
+    }
+   ],
+   "number": "INV-4305",
+   "po_number": "PO-2605",
+   "subtotal": "78,774.25",
+   "supplier": "Example Packaging Works",
+   "total": "82,712.96",
+   "vat": "3,938.71",
+   "vat_rate": "5%"
+  },
+  "input_tokens": 634,
+  "output_tokens": 436
+ },
+ "8be41f89c19ecdb4213ee46087e23d8a6bcb1f43667cc0587759f60ee72e9353": {
+  "answer": {
+   "currency": "BDT",
+   "date": "2026-09-02",
+   "delivery_number": "DN-7101",
+   "lines": [
+    {
+     "code": "TAP-CL",
+     "description": "Packing tape, clear",
+     "line_total": "4,584.90",
+     "quantity": "51",
+     "unit_price": "89.90"
+    },
+    {
+     "code": "GLV-L",
+     "description": "Work gloves, large",
+     "line_total": "8,832.25",
+     "quantity": "49",
+     "unit_price": "180.25"
+    },
+    {
+     "code": "PEN-BL",
+     "description": "Ball pen blue, box of 12",
+     "line_total": "3,468.00",
+     "quantity": "24",
+     "unit_price": "144.50"
+    },
+    {
+     "code": "PPR-A4",
+     "description": "A4 paper 80 gsm, ream",
+     "line_total": "23,920.00",
+     "quantity": "46",
+     "unit_price": "520.00"
+    }
+   ],
+   "number": "INV-4301",
+   "po_number": "PO-2601",
+   "subtotal": "40,805.15",
+   "supplier": "Example Paper House",
+   "total": "40,805.15",
+   "vat": "0.00",
+   "vat_rate": "0%"
+  },
+  "input_tokens": 634,
+  "output_tokens": 431
+ },
+ "8fbc8fb805003d49952f8bcbc9465fcf05f8ab6ec9851aec5d3febbb93005fb7": {
+  "answer": {
+   "lines": [
+    {
+     "code": "GLV-L",
+     "description": "Work gloves, large",
+     "quantity": "10"
+    },
+    {
+     "code": "BOX-M",
+     "description": "Carton box, medium",
+     "quantity": "16"
+    },
+    {
+     "code": "FIL-LG",
+     "description": "Lever arch file",
+     "quantity": "14"
+    },
+    {
+     "code": "INK-BK",
+     "description": "Printer ink black",
+     "quantity": "19"
+    }
+   ],
+   "number": "DN-7104",
+   "po_number": "PO-2604",
+   "supplier": "Example Hardware Point"
+  },
+  "input_tokens": 635,
+  "output_tokens": 195
+ },
+ "90857f77ec606fc961ecac897d3a1aa28628f42215343aeb7bbc250eac9bf7af": {
+  "answer": {
+   "currency": "BDT",
+   "lines": [
+    {
+     "code": "GLV-L",
+     "description": "Work gloves, large",
+     "quantity": "30",
+     "unit_price": "180.25"
+    },
+    {
+     "code": "SOAP-5",
+     "description": "Liquid soap 5 l",
+     "quantity": "11",
+     "unit_price": "735.50"
+    },
+    {
+     "code": "BOX-M",
+     "description": "Carton box, medium",
+     "quantity": "35",
+     "unit_price": "38.25"
+    },
+    {
+     "code": "TIS-BX",
+     "description": "Tissue box",
+     "quantity": "45",
+     "unit_price": "65.00"
+    },
+    {
+     "code": "SCR-ST",
+     "description": "Screwdriver set",
+     "quantity": "30",
+     "unit_price": "950.00"
+    }
+   ],
+   "number": "PO-2606",
+   "supplier": "Example Hardware Point",
+   "vat_rate": "0%"
+  },
+  "input_tokens": 635,
+  "output_tokens": 309
+ },
+ "92cad8cfdb46149e88766029481605f4c8639d213fba213a06bd5182fa9137d4": {
+  "answer": {
+   "currency": "BDT",
+   "date": "2026-09-03",
+   "delivery_number": "DN-7102",
+   "lines": [
+    {
+     "code": "PPR-A4",
+     "description": "A4 paper 80 gsm, ream",
+     "line_total": "7,280.00",
+     "quantity": "14",
+     "unit_price": "520.00"
+    },
+    {
+     "code": "TAP-CL",
+     "description": "Packing tape, clear",
+     "line_total": "1,078.80",
+     "quantity": "12",
+     "unit_price": "89.90"
+    },
+    {
+     "code": "CBL-3M",
+     "description": "Extension cable 3 m",
+     "line_total": "23,040.00",
+     "quantity": "36",
+     "unit_price": "640.00"
+    },
+    {
+     "code": "INK-BK",
+     "description": "Printer ink black",
+     "line_total": "9,440.00",
+     "quantity": "8",
+     "unit_price": "1,180.00"
+    }
+   ],
+   "number": "INV-4302",
+   "po_number": "PO-2602",
+   "subtotal": "40,838.80",
+   "supplier": "Example Hardware Point",
+   "total": "46,964.62",
+   "vat": "6,125.82",
+   "vat_rate": "15%"
+  },
+  "input_tokens": 634,
+  "output_tokens": 433
+ },
+ "971a34a5684f25325948007de4f5ff0b50acd115feebf6106eb545428d6ac511": {
+  "answer": {
+   "currency": "BDT",
+   "date": "2026-09-07",
+   "delivery_number": "DN-7106",
+   "lines": [
+    {
+     "code": "GLV-L",
+     "description": "Work gloves, large",
+     "line_total": "5,407.50",
+     "quantity": "30",
+     "unit_price": "180.25"
+    },
+    {
+     "code": "SOAP-5",
+     "description": "Liquid soap 5 l",
+     "line_total": "8,090.50",
+     "quantity": "11",
+     "unit_price": "735.50"
+    },
+    {
+     "code": "BOX-M",
+     "description": "Carton box, medium",
+     "line_total": "1,338.75",
+     "quantity": "35",
+     "unit_price": "38.25"
+    },
+    {
+     "code": "TIS-BX",
+     "description": "Tissue box",
+     "line_total": "2,925.00",
+     "quantity": "45",
+     "unit_price": "65.00"
+    },
+    {
+     "code": "SCR-ST",
+     "description": "Screwdriver set",
+     "line_total": "28,500.00",
+     "quantity": "30",
+     "unit_price": "950.00"
+    }
+   ],
+   "number": "INV-4306",
+   "po_number": "PO-2606",
+   "subtotal": "46,261.75",
+   "supplier": "Example Hardware Point",
+   "total": "46,262.75",
+   "vat": "1.00",
+   "vat_rate": "0%"
+  },
+  "input_tokens": 634,
+  "output_tokens": 486
+ },
+ "9a0d0981945766016c0f0abc970f3de48d4cbadcb73ce7cf8678dfe43527073c": {
+  "answer": {
+   "currency": "BDT",
+   "date": "2026-09-05",
+   "delivery_number": "DN-7104",
+   "lines": [
+    {
+     "code": "GLV-L",
+     "description": "Work gloves, large",
+     "line_total": "1,802.51",
+     "quantity": "10",
+     "unit_price": "180.25"
+    },
+    {
+     "code": "BOX-M",
+     "description": "Carton box, medium",
+     "line_total": "612.00",
+     "quantity": "16",
+     "unit_price": "38.25"
+    },
+    {
+     "code": "FIL-LG",
+     "description": "Lever arch file",
+     "line_total": "3,020.50",
+     "quantity": "14",
+     "unit_price": "215.75"
+    },
+    {
+     "code": "INK-BK",
+     "description": "Printer ink black",
+     "line_total": "22,420.00",
+     "quantity": "19",
+     "unit_price": "1,180.00"
+    }
+   ],
+   "number": "INV-4304",
+   "po_number": "PO-2604",
+   "subtotal": "27,855.01",
+   "supplier": "Example Hardware Point",
+   "total": "32,033.26",
+   "vat": "4,178.25",
+   "vat_rate": "15%"
+  },
+  "input_tokens": 634,
+  "output_tokens": 421
+ },
+ "adcd2e85365f21c08864e0a7af27a6d8e3cbd59c50eeedc066eff9b86202a86e": {
+  "answer": {
+   "currency": "BDT",
+   "lines": [
+    {
+     "code": "GLV-L",
+     "description": "Work gloves, large",
+     "quantity": "43",
+     "unit_price": "180.25"
+    },
+    {
+     "code": "LED-12",
+     "description": "LED bulb 12 W",
+     "quantity": "28",
+     "unit_price": "275.00"
+    },
+    {
+     "code": "CBL-3M",
+     "description": "Extension cable 3 m",
+     "quantity": "35",
+     "unit_price": "640.00"
+    }
+   ],
+   "number": "PO-2609",
+   "supplier": "Example Office Mart",
+   "vat_rate": "15%"
+  },
+  "input_tokens": 635,
+  "output_tokens": 214
+ },
+ "cc1045a8b6bc57fde04bea7a250304a45a535b6aea2cd25081ab191ebbbacc7f": {
+  "answer": {
+   "lines": [
+    {
+     "code": "BOX-M",
+     "description": "Carton box, medium",
+     "quantity": "30"
+    },
+    {
+     "code": "TAP-CL",
+     "description": "Packing tape, clear",
+     "quantity": "40"
+    },
+    {
+     "code": "PEN-BL",
+     "description": "Ball pen blue, box of 12",
+     "quantity": "22"
+    },
+    {
+     "code": "INK-BK",
+     "description": "Printer ink black",
+     "quantity": "13"
+    },
+    {
+     "code": "GLV-L",
+     "description": "Work gloves, large",
+     "quantity": "56"
+    }
+   ],
+   "number": "DN-7103",
+   "po_number": "PO-2603",
+   "supplier": "Example Hardware Point"
+  },
+  "input_tokens": 635,
+  "output_tokens": 236
+ },
+ "d802e5427a3469e86a1b7ec9b8d065112de1493301f6e6549c6cdbacabab85f8": {
+  "answer": {
+   "currency": "BDT",
+   "lines": [
+    {
+     "code": "TAP-CL",
+     "description": "Packing tape, clear",
+     "quantity": "51",
+     "unit_price": "89.90"
+    },
+    {
+     "code": "GLV-L",
+     "description": "Work gloves, large",
+     "quantity": "49",
+     "unit_price": "180.25"
+    },
+    {
+     "code": "PEN-BL",
+     "description": "Ball pen blue, box of 12",
+     "quantity": "24",
+     "unit_price": "144.50"
+    },
+    {
+     "code": "PPR-A4",
+     "description": "A4 paper 80 gsm, ream",
+     "quantity": "46",
+     "unit_price": "520.00"
+    }
+   ],
+   "number": "PO-2601",
+   "supplier": "Example Paper House",
+   "vat_rate": "0%"
+  },
+  "input_tokens": 635,
+  "output_tokens": 271
+ },
+ "e0f9f526cb0e5f24f048bf2e7520f680cbbc731f191832b8416a736227e6f556": {
+  "answer": {
+   "currency": "BDT",
+   "lines": [
+    {
+     "code": "TAP-CL",
+     "description": "Packing tape, clear",
+     "quantity": "51",
+     "unit_price": "89.90"
+    },
+    {
+     "code": "GLV-L",
+     "description": "Work gloves, large",
+     "quantity": "49",
+     "unit_price": "180.25"
+    },
+    {
+     "code": "PEN-BL",
+     "description": "Ball pen blue, box of 12",
+     "quantity": "24",
+     "unit_price": "144.50"
+    },
+    {
+     "code": "PPR-A4",
+     "description": "A4 paper 80 gsm, ream",
+     "quantity": "46",
+     "unit_price": "520.00"
+    }
+   ],
+   "number": "PO-2601",
+   "supplier": "Example Paper House",
+   "vat_rate": "0%"
+  },
+  "input_tokens": 635,
+  "output_tokens": 271
+ },
+ "e9ccf592f305b4f94f069466f6dea57d37756067c0f0791975ec87d35805e3d5": {
+  "answer": {
+   "lines": [
+    {
+     "code": "TAP-CL",
+     "description": "Packing tape, clear",
+     "quantity": "52"
+    },
+    {
+     "code": "LED-12",
+     "description": "LED bulb 12 W",
+     "quantity": "26"
+    },
+    {
+     "code": "PEN-BL",
+     "description": "Ball pen blue, box of 12",
+     "quantity": "52"
+    },
+    {
+     "code": "INK-BK",
+     "description": "Printer ink black",
+     "quantity": "21"
+    },
+    {
+     "code": "TIS-BX",
+     "description": "Tissue box",
+     "quantity": "35"
+    }
+   ],
+   "number": "DN-7110",
+   "po_number": "PO-2610",
+   "supplier": "Example Packaging Works"
+  },
+  "input_tokens": 635,
+  "output_tokens": 236
+ },
+ "ede032836ab82ffa0b8776ecae0df17f33ac964bb97fcf2ef8b5875d7ccdb3d6": {
+  "answer": {
+   "currency": "BDT",
+   "lines": [
+    {
+     "code": "LED-12",
+     "description": "LED bulb 12 W",
+     "quantity": "39",
+     "unit_price": "275.00"
+    },
+    {
+     "code": "PPR-A4",
+     "description": "A4 paper 80 gsm, ream",
+     "quantity": "28",
+     "unit_price": "520.00"
+    },
+    {
+     "code": "INK-BK",
+     "description": "Printer ink black",
+     "quantity": "44",
+     "unit_price": "1,180.00"
+    },
+    {
+     "code": "BOX-M",
+     "description": "Carton box, medium",
+     "quantity": "41",
+     "unit_price": "38.25"
+    }
+   ],
+   "number": "PO-2605",
+   "supplier": "Example Packaging Works",
+   "vat_rate": "5%"
+  },
+  "input_tokens": 635,
+  "output_tokens": 270
+ }
+}

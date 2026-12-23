@@ -1,0 +1,168 @@
+%PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R /F3 4 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+>>
+endobj
+5 0 obj
+<<
+/Contents 9 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 8 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+6 0 obj
+<<
+/PageMode /UseNone /Pages 8 0 R /Type /Catalog
+>>
+endobj
+7 0 obj
+<<
+/Author (\(anonymous\)) /CreationDate (D:20000101000000+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20000101000000+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (Purchase Order) /Trapped /False
+>>
+endobj
+8 0 obj
+<<
+/Count 1 /Kids [ 5 0 R ] /Type /Pages
+>>
+endobj
+9 0 obj
+<<
+/Length 2081
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 78 741.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 18 Tf 22 TL 134.1378 0 Td (PURCHASE ORDER) Tj T* -134.1378 0 Td ET
+Q
+Q
+q
+1 0 0 1 78 663.8898 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 6 59 Tm (PO No) Tj T* ET
+BT 1 0 0 1 58.56 59 Tm (PO-2657) Tj T* ET
+BT 1 0 0 1 6 41 Tm (Supplier) Tj T* ET
+BT 1 0 0 1 58.56 41 Tm (Example Paper House) Tj T* ET
+BT 1 0 0 1 6 23 Tm (Currency) Tj T* ET
+BT 1 0 0 1 58.56 23 Tm (BDT) Tj T* ET
+BT 1 0 0 1 6 5 Tm (VAT rate) Tj T* ET
+BT 1 0 0 1 58.56 5 Tm (15%) Tj T* ET
+q
+Q
+Q
+Q
+q
+1 0 0 1 78 649.8898 cm
+Q
+q
+1 0 0 1 174.1528 541.8898 cm
+q
+.121569 .227451 .372549 rg
+n 0 108 246.97 -18 re f*
+1 1 1 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 6 95 Tm (Code) Tj T* ET
+BT 1 0 0 1 54.67 95 Tm (Item) Tj T* ET
+BT 1 0 0 1 171.18 95 Tm (Qty) Tj T* ET
+BT 1 0 0 1 198.74 95 Tm (Unit price) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 6 77 Tm (TIS-BX) Tj T* ET
+BT 1 0 0 1 54.67 77 Tm (Tissue box) Tj T* ET
+BT 1 0 0 1 175.62 77 Tm (59) Tj T* ET
+BT 1 0 0 1 215.95 77 Tm (65.00) Tj T* ET
+BT 1 0 0 1 6 59 Tm (PEN-BL) Tj T* ET
+BT 1 0 0 1 54.67 59 Tm (Ball pen blue, box of 12) Tj T* ET
+BT 1 0 0 1 181.18 59 Tm (8) Tj T* ET
+BT 1 0 0 1 210.39 59 Tm (144.50) Tj T* ET
+BT 1 0 0 1 6 41 Tm (CBL-3M) Tj T* ET
+BT 1 0 0 1 54.67 41 Tm (Extension cable 3 m) Tj T* ET
+BT 1 0 0 1 175.62 41 Tm (22) Tj T* ET
+BT 1 0 0 1 210.39 41 Tm (640.00) Tj T* ET
+BT 1 0 0 1 6 23 Tm (BOX-M) Tj T* ET
+BT 1 0 0 1 54.67 23 Tm (Carton box, medium) Tj T* ET
+BT 1 0 0 1 175.62 23 Tm (11) Tj T* ET
+BT 1 0 0 1 215.95 23 Tm (38.25) Tj T* ET
+BT 1 0 0 1 6 5 Tm (LED-12) Tj T* ET
+BT 1 0 0 1 54.67 5 Tm (LED bulb 12 W) Tj T* ET
+BT 1 0 0 1 181.18 5 Tm (8) Tj T* ET
+BT 1 0 0 1 210.39 5 Tm (275.00) Tj T* ET
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.4 w
+n 0 90 m 246.97 90 l S
+n 0 72 m 246.97 72 l S
+n 0 54 m 246.97 54 l S
+n 0 36 m 246.97 36 l S
+n 0 18 m 246.97 18 l S
+n 0 0 m 246.97 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 78 531.8898 cm
+Q
+q
+1 0 0 1 78 507.8898 cm
+Q
+q
+1 0 0 1 78 489.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F3 10 Tf 12 TL (Sample document with made-up data. Not a real bill.) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000061 00000 n 
+0000000112 00000 n 
+0000000219 00000 n 
+0000000331 00000 n 
+0000000446 00000 n 
+0000000649 00000 n 
+0000000717 00000 n 
+0000000998 00000 n 
+0000001057 00000 n 
+trailer
+<<
+/ID 
+[<af15e492dce1a89456d7d67bbc2f0a2e><af15e492dce1a89456d7d67bbc2f0a2e>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 7 0 R
+/Root 6 0 R
+/Size 10
+>>
+startxref
+3189
+%%EOF

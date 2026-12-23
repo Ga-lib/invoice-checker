@@ -1,0 +1,10 @@
+**
+!src
+!web
+web/node_modules
+web/dist
+!data/holdout
+!data/readings
+!requirements-app.txt
+!pyproject.toml
+**/__pycache__
