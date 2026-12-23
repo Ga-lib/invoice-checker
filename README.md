@@ -81,3 +81,6 @@ Fair test on 100 fresh made-up bills: every value was read correctly, all 55 pla
 caught and no clean bill was stopped. Real bills are harder. Details: [Accuracy](docs/accuracy.md).
 
 [Plan](docs/plan.md) · [Known limits](docs/known-issues.md) · [Accuracy](docs/accuracy.md)
+
+## License
+[MIT](LICENSE)
