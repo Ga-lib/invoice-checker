@@ -11,6 +11,7 @@ const PAPER_FIELDS: Record<Kind, [string, string][]> = {
     ["supplier", "Supplier"],
     ["currency", "Currency"],
     ["vat_rate", "VAT rate"],
+    ["freight", "Delivery charge"],
   ],
   delivery: [
     ["number", "Delivery number"],
@@ -26,6 +27,7 @@ const PAPER_FIELDS: Record<Kind, [string, string][]> = {
     ["currency", "Currency"],
     ["vat_rate", "VAT rate"],
     ["subtotal", "Subtotal"],
+    ["freight", "Delivery charge"],
     ["vat", "VAT amount"],
     ["total", "Total"],
   ],
@@ -50,7 +52,7 @@ const LINE_FIELDS: Record<Kind, [string, string][]> = {
     ["line_total", "Amount"],
   ],
 };
-const MONEY = new Set(["unit_price", "line_total", "subtotal", "vat", "total"]);
+const MONEY = new Set(["unit_price", "line_total", "subtotal", "freight", "vat", "total"]);
 
 function typed(source: Paper | Line | null, fields: [string, string][]): Values {
   const values = (source ?? {}) as Record<string, string | number | null | undefined>;

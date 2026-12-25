@@ -19,7 +19,7 @@ import httpx
 import pdfplumber
 from pdfplumber.utils import cluster_objects
 
-from .models import DeliveryNote, Invoice, PurchaseOrder
+from .models import DeliveryLine, DeliveryNote, Invoice, PurchaseOrder
 
 Document = PurchaseOrder | DeliveryNote | Invoice
 URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
@@ -46,17 +46,20 @@ AMOUNT = re.compile(
 )
 # Long names are broken over two lines, with other cells in between.
 WRAPPED_FIELDS = {"description", "supplier"}
-MONEY_FIELDS = {"unit_price", "line_total", "subtotal", "vat", "total"}
+MONEY_FIELDS = {"unit_price", "line_total", "subtotal", "freight", "vat", "total"}
 HINTS = {
     "number": "this document's own number",
     "po_number": "the purchase order it refers to",
     "delivery_number": "the delivery note (challan) it refers to",
     "vat_rate": "the VAT percentage, like 7.5%",
+    "freight": "the charge for delivery, freight or shipping",
     "vat": "the VAT amount",
     "total": "the final amount to pay",
     "code": "the item code",
     "description": "the item name",
 }
+# If some goods were refused at the door, only the accepted ones may be billed.
+ACCEPTED = "the quantity accepted if there is such a column, else the quantity delivered"
 PROMPT = """Copy the fields from this {kind} exactly as they are printed.
 A bar | separates the table cells. Use the column headings to tell the numbers apart.
 Use null for a field that is not printed. Give one entry for each item row, in order.
@@ -206,6 +209,8 @@ def _schema(kind) -> dict:
             properties[field] = {"type": "array", "items": _schema(line_type(kind))}
         else:
             hint = HINTS.get(field, field.replace("_", " "))
+            if kind is DeliveryLine and field == "quantity":
+                hint = ACCEPTED
             properties[field] = {"type": ["string", "null"], "description": hint}
     return {"type": "object", "properties": properties, "required": list(properties)}
 

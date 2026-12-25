@@ -37,6 +37,7 @@ export type Paper = {
   currency?: string | null;
   vat_rate?: number | null;
   subtotal?: number | null;
+  freight?: number | null;
   vat?: number | null;
   total?: number | null;
   lines: Line[];
@@ -155,6 +156,7 @@ export const PROBLEMS: Record<string, string> = {
   wrong_total: "Wrong total",
   duplicate: "Repeated bill",
   vat_rate_mismatch: "Wrong VAT rate",
+  freight: "Delivery charge",
   wrong_document: "Papers do not match",
   unreadable: "Could not be read",
   from_picture: "Read from a picture",

@@ -36,3 +36,5 @@
 - 2026-12-23: Amounts may have a currency sign. "$" counts as USD. Two different signs are unclear.
 - 2026-12-23: A delivery note may cut the supplier's name short. The order must show it in full.
 - 2026-12-23: A code or a name is enough for an item. A name over two lines counts as printed.
+- 2026-12-24: A delivery charge must be on the order, up to that amount. Otherwise the bill stops.
+- 2026-12-24: If a delivery note shows an accepted quantity, that one counts, not the received one.

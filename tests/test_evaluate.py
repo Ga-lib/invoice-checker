@@ -21,7 +21,7 @@ def as_printed(document) -> dict:
             value if isinstance(value, str) else str(value) if name == "quantity" else money(value)
         )
 
-    return {name: show(name, value) for name, value in document}
+    return {name: None if value is None else show(name, value) for name, value in document}
 
 
 def perfect() -> dict:

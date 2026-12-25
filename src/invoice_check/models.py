@@ -45,6 +45,7 @@ class PurchaseOrder(Model):
     currency: str | None
     vat_rate: int | None
     lines: tuple[OrderLine, ...]
+    freight: int | None = None  # may be missing, most papers have no delivery charge
 
 
 class DeliveryLine(Model):
@@ -78,6 +79,7 @@ class Invoice(Model):
     vat_rate: int | None
     lines: tuple[InvoiceLine, ...]
     subtotal: int | None
+    freight: int | None = None
     vat: int | None
     total: int | None
 
@@ -91,6 +93,7 @@ class IssueCode(StrEnum):
     OVER_ORDERED = "over_ordered"
     NOT_ORDERED = "not_ordered"
     WRONG_TOTAL = "wrong_total"
+    FREIGHT = "freight"
     DUPLICATE = "duplicate"
     FROM_PICTURE = "from_picture"
 

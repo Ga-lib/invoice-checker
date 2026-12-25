@@ -217,8 +217,12 @@ function Comparison({ invoice, order, delivery }: Record<Kind, Paper>) {
     stated != null &&
     parts.every((part) => part != null) &&
     stated !== parts.reduce<number>((sum, part) => sum + part!, 0);
-  const rightVat =
-    subtotal != null && vat_rate != null ? Math.floor((subtotal * vat_rate + 5000) / 10000) : null;
+  const freight = invoice.freight ?? 0;
+  const vatOn = (amount: number) =>
+    vat_rate == null ? null : Math.floor((amount * vat_rate + 5000) / 10000);
+  // Some sellers also add VAT to the delivery charge.
+  const wrongVat =
+    subtotal != null && differs(vat, vatOn(subtotal)) && differs(vat, vatOn(subtotal + freight));
   return (
     <section className="tile comparison">
       <h2>Side by side</h2>
@@ -286,13 +290,18 @@ function Comparison({ invoice, order, delivery }: Record<Kind, Paper>) {
           <Total label="Subtotal" wrong={differs(subtotal, ...lineTotals)}>
             {money(subtotal)}
           </Total>
+          {freight > 0 && (
+            <Total label="Delivery charge" wrong={freight > (order.freight ?? 0)}>
+              {money(freight)}
+            </Total>
+          )}
           <Total
             label={vat_rate == null ? "VAT" : `VAT ${vat_rate / 100}%`}
-            wrong={differs(vat, rightVat) || vat_rate !== order.vat_rate}
+            wrong={wrongVat || vat_rate !== order.vat_rate}
           >
             {money(vat)}
           </Total>
-          <Total label={`Total ${invoice.currency ?? ""}`} wrong={differs(total, subtotal, vat)}>
+          <Total label={`Total ${invoice.currency ?? ""}`} wrong={differs(total, subtotal, freight, vat)}>
             {money(total)}
           </Total>
         </tfoot>

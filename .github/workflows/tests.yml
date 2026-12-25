@@ -39,7 +39,7 @@ jobs:
           python -m invoice_check.evaluate data/holdout data/readings/gemini-3.5-flash-lite.json \
             --gate 100 | tee -a "$GITHUB_STEP_SUMMARY"
           python -m invoice_check.evaluate data/samples data/readings/gemini-3.5-flash-lite.json \
-            --gate 72 | tee -a "$GITHUB_STEP_SUMMARY"
+            --gate 100 | tee -a "$GITHUB_STEP_SUMMARY"
           python -m invoice_check.evaluate data/scans data/readings/gemini-3.1-flash-lite.json \
             --gate 10 | tee -a "$GITHUB_STEP_SUMMARY"
   image:

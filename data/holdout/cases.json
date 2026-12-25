@@ -31,7 +31,8 @@
      "quantity": 46,
      "unit_price": 52000
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7101",
@@ -99,6 +100,7 @@
     }
    ],
    "subtotal": 4080515,
+   "freight": null,
    "vat": 0,
    "total": 4080515
   },
@@ -137,7 +139,8 @@
      "quantity": 8,
      "unit_price": 118000
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7102",
@@ -205,6 +208,7 @@
     }
    ],
    "subtotal": 4083880,
+   "freight": null,
    "vat": 612582,
    "total": 4696462
   },
@@ -249,7 +253,8 @@
      "quantity": 57,
      "unit_price": 18025
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7103",
@@ -329,6 +334,7 @@
     }
    ],
    "subtotal": 3354975,
+   "freight": null,
    "vat": 167749,
    "total": 3522724
   },
@@ -370,7 +376,8 @@
      "quantity": 19,
      "unit_price": 118000
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7104",
@@ -438,6 +445,7 @@
     }
    ],
    "subtotal": 2785501,
+   "freight": null,
    "vat": 417825,
    "total": 3203326
   },
@@ -478,7 +486,8 @@
      "quantity": 41,
      "unit_price": 3825
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7105",
@@ -546,6 +555,7 @@
     }
    ],
    "subtotal": 7877425,
+   "freight": null,
    "vat": 393871,
    "total": 8271296
   },
@@ -592,7 +602,8 @@
      "quantity": 30,
      "unit_price": 95000
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7106",
@@ -672,6 +683,7 @@
     }
    ],
    "subtotal": 4626175,
+   "freight": null,
    "vat": 100,
    "total": 4626275
   },
@@ -718,7 +730,8 @@
      "quantity": 11,
      "unit_price": 18025
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7107",
@@ -805,6 +818,7 @@
     }
    ],
    "subtotal": 4304725,
+   "freight": null,
    "vat": 215236,
    "total": 4519961
   },
@@ -843,7 +857,8 @@
      "quantity": 46,
      "unit_price": 52000
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7101",
@@ -911,6 +926,7 @@
     }
    ],
    "subtotal": 4080515,
+   "freight": null,
    "vat": 0,
    "total": 4080515
   },
@@ -945,7 +961,8 @@
      "quantity": 35,
      "unit_price": 64000
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7109",
@@ -1001,6 +1018,7 @@
     }
    ],
    "subtotal": 3785075,
+   "freight": null,
    "vat": 567761,
    "total": 4352837
   },
@@ -1047,7 +1065,8 @@
      "quantity": 35,
      "unit_price": 6500
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7110",
@@ -1127,6 +1146,7 @@
     }
    ],
    "subtotal": 4639380,
+   "freight": null,
    "vat": 695907,
    "total": 5335287
   },
@@ -1159,7 +1179,8 @@
      "quantity": 24,
      "unit_price": 52000
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7111",
@@ -1215,6 +1236,7 @@
     }
    ],
    "subtotal": 8032900,
+   "freight": null,
    "vat": 602468,
    "total": 8635368
   },
@@ -1247,7 +1269,8 @@
      "quantity": 37,
      "unit_price": 73550
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7112",
@@ -1310,6 +1333,7 @@
     }
    ],
    "subtotal": 6382400,
+   "freight": null,
    "vat": 478680,
    "total": 6861080
   },
@@ -1342,7 +1366,8 @@
      "quantity": 27,
      "unit_price": 18025
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7113",
@@ -1398,6 +1423,7 @@
     }
    ],
    "subtotal": 1408725,
+   "freight": null,
    "vat": 70436,
    "total": 1479161
   },
@@ -1438,7 +1464,8 @@
      "quantity": 28,
      "unit_price": 8990
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7114",
@@ -1513,6 +1540,7 @@
     }
    ],
    "subtotal": 3574420,
+   "freight": null,
    "vat": 536163,
    "total": 4110583
   },
@@ -1548,7 +1576,8 @@
      "quantity": 35,
      "unit_price": 18025
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7115",
@@ -1604,6 +1633,7 @@
     }
    ],
    "subtotal": 1184795,
+   "freight": null,
    "vat": 88860,
    "total": 1273655
   },
@@ -1630,7 +1660,8 @@
      "quantity": 16,
      "unit_price": 21575
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7116",
@@ -1674,6 +1705,7 @@
     }
    ],
    "subtotal": 480675,
+   "freight": null,
    "vat": 0,
    "total": 480675
   },
@@ -1720,7 +1752,8 @@
      "quantity": 56,
      "unit_price": 73550
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7117",
@@ -1800,6 +1833,7 @@
     }
    ],
    "subtotal": 9505750,
+   "freight": null,
    "vat": 1425863,
    "total": 10931613
   },
@@ -1832,7 +1866,8 @@
      "quantity": 56,
      "unit_price": 118000
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7118",
@@ -1895,6 +1930,7 @@
     }
    ],
    "subtotal": 7524300,
+   "freight": null,
    "vat": 564323,
    "total": 8088623
   },
@@ -1939,7 +1975,8 @@
      "quantity": 42,
      "unit_price": 18025
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7119",
@@ -2019,6 +2056,7 @@
     }
    ],
    "subtotal": 7270775,
+   "freight": null,
    "vat": 363539,
    "total": 7634314
   },
@@ -2053,7 +2091,8 @@
      "quantity": 57,
      "unit_price": 8990
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7120",
@@ -2109,6 +2148,7 @@
     }
    ],
    "subtotal": 5734430,
+   "freight": null,
    "vat": 860165,
    "total": 6594595
   },
@@ -2161,7 +2201,8 @@
      "quantity": 14,
      "unit_price": 3825
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7121",
@@ -2253,6 +2294,7 @@
     }
    ],
    "subtotal": 8505808,
+   "freight": null,
    "vat": 425290,
    "total": 8931098
   },
@@ -2305,7 +2347,8 @@
      "quantity": 17,
      "unit_price": 3825
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7122",
@@ -2397,6 +2440,7 @@
     }
    ],
    "subtotal": 6750825,
+   "freight": null,
    "vat": 0,
    "total": 6750825
   },
@@ -2447,7 +2491,8 @@
      "quantity": 35,
      "unit_price": 73550
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7123",
@@ -2539,6 +2584,7 @@
     }
    ],
    "subtotal": 8203930,
+   "freight": null,
    "vat": 1230590,
    "total": 9434520
   },
@@ -2591,7 +2637,8 @@
      "quantity": 32,
      "unit_price": 95000
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7124",
@@ -2683,6 +2730,7 @@
     }
    ],
    "subtotal": 4903400,
+   "freight": null,
    "vat": 367755,
    "total": 5271155
   },
@@ -2721,7 +2769,8 @@
      "quantity": 30,
      "unit_price": 8990
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7125",
@@ -2796,6 +2845,7 @@
     }
    ],
    "subtotal": 4986700,
+   "freight": null,
    "vat": 249335,
    "total": 5236035
   },
@@ -2828,7 +2878,8 @@
      "quantity": 31,
      "unit_price": 73550
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7126",
@@ -2884,6 +2935,7 @@
     }
    ],
    "subtotal": 5514500,
+   "freight": null,
    "vat": 275725,
    "total": 5790225
   },
@@ -2924,7 +2976,8 @@
      "quantity": 29,
      "unit_price": 8990
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7127",
@@ -2992,6 +3045,7 @@
     }
    ],
    "subtotal": 5618010,
+   "freight": null,
    "vat": 0,
    "total": 5618010
   },
@@ -3018,7 +3072,8 @@
      "quantity": 21,
      "unit_price": 14450
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7128",
@@ -3062,6 +3117,7 @@
     }
    ],
    "subtotal": 411325,
+   "freight": null,
    "vat": 0,
    "total": 411325
   },
@@ -3106,7 +3162,8 @@
      "quantity": 8,
      "unit_price": 8990
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7129",
@@ -3193,6 +3250,7 @@
     }
    ],
    "subtotal": 4276895,
+   "freight": null,
    "vat": 213845,
    "total": 4490740
   },
@@ -3237,7 +3295,8 @@
      "quantity": 8,
      "unit_price": 8990
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7129",
@@ -3324,6 +3383,7 @@
     }
    ],
    "subtotal": 4276895,
+   "freight": null,
    "vat": 213845,
    "total": 4490740
   },
@@ -3352,7 +3412,8 @@
      "quantity": 21,
      "unit_price": 14450
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7131",
@@ -3408,6 +3469,7 @@
     }
    ],
    "subtotal": 1692850,
+   "freight": null,
    "vat": 126964,
    "total": 1819814
   },
@@ -3436,7 +3498,8 @@
      "quantity": 22,
      "unit_price": 73550
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7132",
@@ -3487,6 +3550,7 @@
     }
    ],
    "subtotal": 4070100,
+   "freight": null,
    "vat": 610515,
    "total": 4680615
   },
@@ -3528,7 +3592,8 @@
      "quantity": 53,
      "unit_price": 27500
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7133",
@@ -3596,6 +3661,7 @@
     }
    ],
    "subtotal": 7449350,
+   "freight": null,
    "vat": 372468,
    "total": 7821818
   },
@@ -3634,7 +3700,8 @@
      "quantity": 37,
      "unit_price": 18025
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7134",
@@ -3702,6 +3769,7 @@
     }
    ],
    "subtotal": 2701425,
+   "freight": null,
    "vat": 135071,
    "total": 2836496
   },
@@ -3748,7 +3816,8 @@
      "quantity": 8,
      "unit_price": 8990
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7129",
@@ -3835,6 +3904,7 @@
     }
    ],
    "subtotal": 4276895,
+   "freight": null,
    "vat": 213845,
    "total": 4490740
   },
@@ -3881,7 +3951,8 @@
      "quantity": 50,
      "unit_price": 21575
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7136",
@@ -3961,6 +4032,7 @@
     }
    ],
    "subtotal": 5785676,
+   "freight": null,
    "vat": 867851,
    "total": 6653527
   },
@@ -3990,7 +4062,8 @@
      "quantity": 21,
      "unit_price": 18025
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7137",
@@ -4046,6 +4119,7 @@
     }
    ],
    "subtotal": 1151500,
+   "freight": null,
    "vat": 57575,
    "total": 1209075
   },
@@ -4098,7 +4172,8 @@
      "quantity": 17,
      "unit_price": 3825
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7122",
@@ -4190,6 +4265,7 @@
     }
    ],
    "subtotal": 6750825,
+   "freight": null,
    "vat": 0,
    "total": 6750825
   },
@@ -4230,7 +4306,8 @@
      "quantity": 21,
      "unit_price": 6500
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7139",
@@ -4293,6 +4370,7 @@
     }
    ],
    "subtotal": 2167170,
+   "freight": null,
    "vat": 108359,
    "total": 2275529
   },
@@ -4333,7 +4411,8 @@
      "quantity": 35,
      "unit_price": 52000
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7140",
@@ -4401,6 +4480,7 @@
     }
    ],
    "subtotal": 5050175,
+   "freight": null,
    "vat": 0,
    "total": 5050175
   },
@@ -4427,7 +4507,8 @@
      "quantity": 30,
      "unit_price": 14450
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7141",
@@ -4478,6 +4559,7 @@
     }
    ],
    "subtotal": 818500,
+   "freight": null,
    "vat": 0,
    "total": 818500
   },
@@ -4516,7 +4598,8 @@
      "quantity": 46,
      "unit_price": 52000
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7101",
@@ -4584,6 +4667,7 @@
     }
    ],
    "subtotal": 4080515,
+   "freight": null,
    "vat": 0,
    "total": 4080515
   },
@@ -4618,7 +4702,8 @@
      "quantity": 14,
      "unit_price": 73550
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7143",
@@ -4674,6 +4759,7 @@
     }
    ],
    "subtotal": 2226750,
+   "freight": null,
    "vat": 167006,
    "total": 2393756
   },
@@ -4706,7 +4792,8 @@
      "quantity": 58,
      "unit_price": 118000
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7144",
@@ -4762,6 +4849,7 @@
     }
    ],
    "subtotal": 7407000,
+   "freight": null,
    "vat": 1111050,
    "total": 8518050
   },
@@ -4814,7 +4902,8 @@
      "quantity": 29,
      "unit_price": 18025
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7145",
@@ -4906,6 +4995,7 @@
     }
    ],
    "subtotal": 4004475,
+   "freight": null,
    "vat": 200224,
    "total": 4204699
   },
@@ -4956,7 +5046,8 @@
      "quantity": 10,
      "unit_price": 95000
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7146",
@@ -5055,6 +5146,7 @@
     }
    ],
    "subtotal": 5666555,
+   "freight": null,
    "vat": 0,
    "total": 5666555
   },
@@ -5093,7 +5185,8 @@
      "quantity": 34,
      "unit_price": 6500
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7147",
@@ -5161,6 +5254,7 @@
     }
    ],
    "subtotal": 2918000,
+   "freight": null,
    "vat": 437700,
    "total": 3355700
   },
@@ -5189,7 +5283,8 @@
      "quantity": 17,
      "unit_price": 18025
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7148",
@@ -5233,6 +5328,7 @@
     }
    ],
    "subtotal": 605425,
+   "freight": null,
    "vat": 45407,
    "total": 650832
   },
@@ -5271,7 +5367,8 @@
      "quantity": 22,
      "unit_price": 52000
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7149",
@@ -5334,6 +5431,7 @@
     }
    ],
    "subtotal": 6379500,
+   "freight": null,
    "vat": 478463,
    "total": 6857963
   },
@@ -5386,7 +5484,8 @@
      "quantity": 17,
      "unit_price": 3825
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7122",
@@ -5478,6 +5577,7 @@
     }
    ],
    "subtotal": 6750825,
+   "freight": null,
    "vat": 0,
    "total": 6750825
   },
@@ -5524,7 +5624,8 @@
      "quantity": 23,
      "unit_price": 21575
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7151",
@@ -5604,6 +5705,7 @@
     }
    ],
    "subtotal": 3050335,
+   "freight": null,
    "vat": 228775,
    "total": 3279110
   },
@@ -5644,7 +5746,8 @@
      "quantity": 52,
      "unit_price": 14450
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7152",
@@ -5712,6 +5815,7 @@
     }
    ],
    "subtotal": 1380150,
+   "freight": null,
    "vat": 207023,
    "total": 1587173
   },
@@ -5740,7 +5844,8 @@
      "quantity": 36,
      "unit_price": 64000
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7153",
@@ -5784,6 +5889,7 @@
     }
    ],
    "subtotal": 4109000,
+   "freight": null,
    "vat": 308175,
    "total": 4417175
   },
@@ -5830,7 +5936,8 @@
      "quantity": 12,
      "unit_price": 118000
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7154",
@@ -5910,6 +6017,7 @@
     }
    ],
    "subtotal": 2943830,
+   "freight": null,
    "vat": 0,
    "total": 2943830
   },
@@ -5960,7 +6068,8 @@
      "quantity": 32,
      "unit_price": 95000
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7124",
@@ -6052,6 +6161,7 @@
     }
    ],
    "subtotal": 4903400,
+   "freight": null,
    "vat": 367755,
    "total": 5271155
   },
@@ -6080,7 +6190,8 @@
      "quantity": 23,
      "unit_price": 52000
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7156",
@@ -6131,6 +6242,7 @@
     }
    ],
    "subtotal": 2317900,
+   "freight": null,
    "vat": 347685,
    "total": 2665585
   },
@@ -6175,7 +6287,8 @@
      "quantity": 8,
      "unit_price": 27500
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7157",
@@ -6255,6 +6368,7 @@
     }
    ],
    "subtotal": 2169175,
+   "freight": null,
    "vat": 325376,
    "total": 2494551
   },
@@ -6299,7 +6413,8 @@
      "quantity": 30,
      "unit_price": 3825
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7158",
@@ -6386,6 +6501,7 @@
     }
    ],
    "subtotal": 6130610,
+   "freight": null,
    "vat": 459796,
    "total": 6590406
   },
@@ -6433,7 +6549,8 @@
      "quantity": 31,
      "unit_price": 52000
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7159",
@@ -6525,6 +6642,7 @@
     }
    ],
    "subtotal": 4453150,
+   "freight": null,
    "vat": 667973,
    "total": 5121123
   },
@@ -6565,7 +6683,8 @@
      "quantity": 9,
      "unit_price": 14450
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7160",
@@ -6633,6 +6752,7 @@
     }
    ],
    "subtotal": 3705575,
+   "freight": null,
    "vat": 275279,
    "total": 3980854
   },
@@ -6679,7 +6799,8 @@
      "quantity": 40,
      "unit_price": 21575
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7161",
@@ -6759,6 +6880,7 @@
     }
    ],
    "subtotal": 4274100,
+   "freight": null,
    "vat": 213705,
    "total": 4487805
   },
@@ -6809,7 +6931,8 @@
      "quantity": 53,
      "unit_price": 64000
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7162",
@@ -6901,6 +7024,7 @@
     }
    ],
    "subtotal": 7317875,
+   "freight": null,
    "vat": 548841,
    "total": 7866716
   },
@@ -6935,7 +7059,8 @@
      "quantity": 60,
      "unit_price": 95000
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7163",
@@ -6998,6 +7123,7 @@
     }
    ],
    "subtotal": 10556375,
+   "freight": null,
    "vat": 791728,
    "total": 11348103
   },
@@ -7042,7 +7168,8 @@
      "quantity": 13,
      "unit_price": 27500
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7164",
@@ -7122,6 +7249,7 @@
     }
    ],
    "subtotal": 2720000,
+   "freight": null,
    "vat": 136000,
    "total": 2856000
   },
@@ -7172,7 +7300,8 @@
      "quantity": 14,
      "unit_price": 21575
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7165",
@@ -7264,6 +7393,7 @@
     }
    ],
    "subtotal": 4903475,
+   "freight": null,
    "vat": 735521,
    "total": 5638997
   },
@@ -7292,7 +7422,8 @@
      "quantity": 55,
      "unit_price": 52000
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7166",
@@ -7336,6 +7467,7 @@
     }
    ],
    "subtotal": 3007100,
+   "freight": null,
    "vat": 451065,
    "total": 3458165
   },
@@ -7368,7 +7500,8 @@
      "quantity": 49,
      "unit_price": 73550
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7167",
@@ -7419,6 +7552,7 @@
     }
    ],
    "subtotal": 5272575,
+   "freight": null,
    "vat": 395443,
    "total": 5668018
   },
@@ -7466,7 +7600,8 @@
      "quantity": 25,
      "unit_price": 73550
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7168",
@@ -7553,6 +7688,7 @@
     }
    ],
    "subtotal": 4794050,
+   "freight": null,
    "vat": 239703,
    "total": 5033753
   },
@@ -7603,7 +7739,8 @@
      "quantity": 10,
      "unit_price": 8990
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7169",
@@ -7695,6 +7832,7 @@
     }
    ],
    "subtotal": 4336050,
+   "freight": null,
    "vat": 216803,
    "total": 4552853
   },
@@ -7733,7 +7871,8 @@
      "quantity": 48,
      "unit_price": 64000
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7170",
@@ -7801,6 +7940,7 @@
     }
    ],
    "subtotal": 5367640,
+   "freight": null,
    "vat": 805146,
    "total": 6172786
   },
@@ -7833,7 +7973,8 @@
      "quantity": 14,
      "unit_price": 73550
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7143",
@@ -7889,6 +8030,7 @@
     }
    ],
    "subtotal": 2226750,
+   "freight": null,
    "vat": 167006,
    "total": 2393756
   },
@@ -7923,7 +8065,8 @@
      "quantity": 17,
      "unit_price": 27500
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7172",
@@ -7979,6 +8122,7 @@
     }
    ],
    "subtotal": 2231281,
+   "freight": null,
    "vat": 0,
    "total": 2231281
   },
@@ -8008,7 +8152,8 @@
      "quantity": 16,
      "unit_price": 8990
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7173",
@@ -8052,6 +8197,7 @@
     }
    ],
    "subtotal": 715840,
+   "freight": null,
    "vat": 53688,
    "total": 769528
   },
@@ -8105,7 +8251,8 @@
      "quantity": 16,
      "unit_price": 27500
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7174",
@@ -8197,6 +8344,7 @@
     }
    ],
    "subtotal": 3847325,
+   "freight": null,
    "vat": 0,
    "total": 3847325
   },
@@ -8225,7 +8373,8 @@
      "quantity": 17,
      "unit_price": 118000
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7175",
@@ -8276,6 +8425,7 @@
     }
    ],
    "subtotal": 2381700,
+   "freight": null,
    "vat": 178628,
    "total": 2560328
   },
@@ -8320,7 +8470,8 @@
      "quantity": 27,
      "unit_price": 14450
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7176",
@@ -8400,6 +8551,7 @@
     }
    ],
    "subtotal": 3037930,
+   "freight": null,
    "vat": 227845,
    "total": 3265775
   },
@@ -8444,7 +8596,8 @@
      "quantity": 39,
      "unit_price": 52000
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7177",
@@ -8531,6 +8684,7 @@
     }
    ],
    "subtotal": 6789575,
+   "freight": null,
    "vat": 339479,
    "total": 7129054
   },
@@ -8572,7 +8726,8 @@
      "quantity": 8,
      "unit_price": 118000
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7102",
@@ -8640,6 +8795,7 @@
     }
    ],
    "subtotal": 4083880,
+   "freight": null,
    "vat": 612582,
    "total": 4696462
   },
@@ -8674,7 +8830,8 @@
      "quantity": 34,
      "unit_price": 52000
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7179",
@@ -8730,6 +8887,7 @@
     }
    ],
    "subtotal": 2317529,
+   "freight": null,
    "vat": 347629,
    "total": 2665158
   },
@@ -8758,7 +8916,8 @@
      "quantity": 22,
      "unit_price": 64000
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7180",
@@ -8814,6 +8973,7 @@
     }
    ],
    "subtotal": 1685000,
+   "freight": null,
    "vat": 84250,
    "total": 1769250
   },
@@ -8842,7 +9002,8 @@
      "quantity": 30,
      "unit_price": 14450
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7141",
@@ -8893,6 +9054,7 @@
     }
    ],
    "subtotal": 818500,
+   "freight": null,
    "vat": 0,
    "total": 818500
   },
@@ -8945,7 +9107,8 @@
      "quantity": 21,
      "unit_price": 73550
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7182",
@@ -9037,6 +9200,7 @@
     }
    ],
    "subtotal": 11199225,
+   "freight": null,
    "vat": 0,
    "total": 11199225
   },
@@ -9063,7 +9227,8 @@
      "quantity": 49,
      "unit_price": 27500
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7183",
@@ -9114,6 +9279,7 @@
     }
    ],
    "subtotal": 6762500,
+   "freight": null,
    "vat": 338125,
    "total": 7100625
   },
@@ -9158,7 +9324,8 @@
      "quantity": 31,
      "unit_price": 21575
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7184",
@@ -9238,6 +9405,7 @@
     }
    ],
    "subtotal": 4606075,
+   "freight": null,
    "vat": 345456,
    "total": 4951531
   },
@@ -9272,7 +9440,8 @@
      "quantity": 10,
      "unit_price": 18025
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7185",
@@ -9323,6 +9492,7 @@
     }
    ],
    "subtotal": 896375,
+   "freight": null,
    "vat": 67228,
    "total": 963603
   },
@@ -9357,7 +9527,8 @@
      "quantity": 48,
      "unit_price": 3825
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7186",
@@ -9413,6 +9584,7 @@
     }
    ],
    "subtotal": 6109150,
+   "freight": null,
    "vat": 916373,
    "total": 7025523
   },
@@ -9451,7 +9623,8 @@
      "quantity": 33,
      "unit_price": 18025
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7187",
@@ -9519,6 +9692,7 @@
     }
    ],
    "subtotal": 2364325,
+   "freight": null,
    "vat": 177324,
    "total": 2541649
   },
@@ -9557,7 +9731,8 @@
      "quantity": 37,
      "unit_price": 14450
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7188",
@@ -9632,6 +9807,7 @@
     }
    ],
    "subtotal": 2462725,
+   "freight": null,
    "vat": 123136,
    "total": 2585861
   },
@@ -9658,7 +9834,8 @@
      "quantity": 57,
      "unit_price": 52000
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7189",
@@ -9702,6 +9879,7 @@
     }
    ],
    "subtotal": 3469750,
+   "freight": null,
    "vat": 520463,
    "total": 3990213
   },
@@ -9736,7 +9914,8 @@
      "quantity": 42,
      "unit_price": 21575
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7190",
@@ -9792,6 +9971,7 @@
     }
    ],
    "subtotal": 4491500,
+   "freight": null,
    "vat": 336863,
    "total": 4828363
   },
@@ -9836,7 +10016,8 @@
      "quantity": 14,
      "unit_price": 64000
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7191",
@@ -9923,6 +10104,7 @@
     }
    ],
    "subtotal": 3145075,
+   "freight": null,
    "vat": 157254,
    "total": 3302329
   },
@@ -9970,7 +10152,8 @@
      "quantity": 40,
      "unit_price": 14450
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7192",
@@ -10050,6 +10233,7 @@
     }
    ],
    "subtotal": 8929450,
+   "freight": null,
    "vat": 669709,
    "total": 9599159
   },
@@ -10096,7 +10280,8 @@
      "quantity": 22,
      "unit_price": 14450
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7193",
@@ -10176,6 +10361,7 @@
     }
    ],
    "subtotal": 10102825,
+   "freight": null,
    "vat": 0,
    "total": 10102825
   },
@@ -10214,7 +10400,8 @@
      "quantity": 54,
      "unit_price": 3825
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7194",
@@ -10294,6 +10481,7 @@
     }
    ],
    "subtotal": 7181575,
+   "freight": null,
    "vat": 0,
    "total": 7181575
   },
@@ -10328,7 +10516,8 @@
      "quantity": 28,
      "unit_price": 18025
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7195",
@@ -10391,6 +10580,7 @@
     }
    ],
    "subtotal": 1211900,
+   "freight": null,
    "vat": 181785,
    "total": 1393685
   },
@@ -10417,7 +10607,8 @@
      "quantity": 56,
      "unit_price": 118000
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7196",
@@ -10461,6 +10652,7 @@
     }
    ],
    "subtotal": 9991300,
+   "freight": null,
    "vat": 0,
    "total": 9991300
   },
@@ -10511,7 +10703,8 @@
      "quantity": 53,
      "unit_price": 73550
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7197",
@@ -10603,6 +10796,7 @@
     }
    ],
    "subtotal": 8678550,
+   "freight": null,
    "vat": 650891,
    "total": 9329441
   },
@@ -10649,7 +10843,8 @@
      "quantity": 15,
      "unit_price": 14450
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7198",
@@ -10729,6 +10924,7 @@
     }
    ],
    "subtotal": 8529275,
+   "freight": null,
    "vat": 0,
    "total": 8529275
   },
@@ -10775,7 +10971,8 @@
      "quantity": 12,
      "unit_price": 3825
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7199",
@@ -10855,6 +11052,7 @@
     }
    ],
    "subtotal": 3353075,
+   "freight": null,
    "vat": 167654,
    "total": 3520729
   },
@@ -10893,7 +11091,8 @@
      "quantity": 54,
      "unit_price": 8990
     }
-   ]
+   ],
+   "freight": null
   },
   "delivery": {
    "number": "DN-7200",
@@ -10968,6 +11167,7 @@
     }
    ],
    "subtotal": 1581635,
+   "freight": null,
    "vat": 0,
    "total": 1581635
   },

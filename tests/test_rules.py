@@ -177,7 +177,7 @@ def test_documents_that_do_not_belong_together(documents):
     assert codes(**documents) == {IssueCode.WRONG_DOCUMENT}
 
 
-@pytest.mark.parametrize("field", Invoice.model_fields)
+@pytest.mark.parametrize("field", [name for name in Invoice.model_fields if name != "freight"])
 def test_any_missing_invoice_field_goes_to_review(field):
     empty = () if field == "lines" else None
     assert codes(invoice(**{field: empty})) == {IssueCode.UNREADABLE}
@@ -320,3 +320,32 @@ def test_the_order_must_show_the_full_supplier_name():
     long, short = "Example Paper House", "Example Paper"
     found = codes(invoice(supplier=long), order(supplier=short), delivery(supplier=long))
     assert found == {IssueCode.WRONG_DOCUMENT}
+
+
+@pytest.mark.parametrize(
+    ("charged", "agreed", "expected"),
+    [
+        (3000, 3000, set()),
+        (2000, 3000, set()),
+        (3000, None, {IssueCode.FREIGHT}),
+        (3001, 3000, {IssueCode.FREIGHT}),
+        (None, 3000, set()),
+        (0, None, set()),
+    ],
+)
+def test_delivery_charge(charged, agreed, expected):
+    bill = invoice(freight=charged, total=63250 + (charged or 0))
+    assert codes(bill, order(freight=agreed)) == expected
+
+
+def test_a_charge_that_was_not_read_makes_the_total_wrong():
+    assert codes(invoice(total=66250), order(freight=3000)) == {IssueCode.WRONG_TOTAL}
+
+
+@pytest.mark.parametrize(
+    ("vat", "expected"), [(8250, set()), (8700, set()), (8500, {IssueCode.WRONG_TOTAL})]
+)
+def test_vat_may_include_the_delivery_charge(vat, expected):
+    # 15% of 550.00 is 82.50, and of 580.00 it is 87.00.
+    bill = invoice(freight=3000, vat=vat, total=55000 + 3000 + vat)
+    assert codes(bill, order(freight=3000)) == expected

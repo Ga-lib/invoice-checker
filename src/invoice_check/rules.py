@@ -111,6 +111,8 @@ def _unreadable(name: str, document: Invoice | PurchaseOrder | DeliveryNote) -> 
     parts = [("", document)] + [(f"line {i} ", x) for i, x in enumerate(document.lines, 1)]
     for prefix, part in parts:
         for field, value in part:
+            if field == "freight" and value is None:
+                continue  # no such charge. If one was not read, the total is wrong
             if field == "code" and not _code(part) and _name(part):
                 continue  # the name is enough
             if field == "description" and not _name(part) and _code(part):
@@ -223,6 +225,14 @@ def _lines(
             message=f"VAT is {invoice.vat_rate / 100:g}%, ordered at {order.vat_rate / 100:g}%",
         )
 
+    charged, agreed = invoice.freight or 0, order.freight or 0
+    if charged > agreed:
+        allowed = f"the order allows {money(agreed)}" if agreed else "the order has none"
+        yield Issue(
+            code=IssueCode.FREIGHT,
+            message=f"Delivery charge of {money(charged)}, {allowed}",
+        )
+
 
 def _quantities(lines: Iterable, key: Callable) -> Counter:
     """Total quantity per item, because one item can be split over several lines."""
@@ -237,10 +247,14 @@ def _totals(invoice: Invoice) -> Iterator[Issue]:
         (f"{_label(line)} line total", line.line_total, amount(line.quantity, line.unit_price))
         for line in invoice.lines
     ]
+    freight = invoice.freight or 0
+    vat = vat_on(invoice.subtotal, invoice.vat_rate)
+    if invoice.vat == vat_on(invoice.subtotal + freight, invoice.vat_rate):
+        vat = invoice.vat  # some sellers also add VAT to the delivery charge
     checks += [
         ("subtotal", invoice.subtotal, sum(line.line_total for line in invoice.lines)),
-        ("VAT", invoice.vat, vat_on(invoice.subtotal, invoice.vat_rate)),
-        ("total", invoice.total, invoice.subtotal + invoice.vat),
+        ("VAT", invoice.vat, vat),
+        ("total", invoice.total, invoice.subtotal + freight + invoice.vat),
     ]
     for label, stated, correct in checks:
         if stated != correct:

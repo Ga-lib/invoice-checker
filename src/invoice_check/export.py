@@ -7,7 +7,8 @@ from .rules import money
 
 COLUMNS = [
     "Bill id", "Status", "Supplier", "Bill number", "Bill date", "Order number", "Delivery number",
-    "Currency", "Subtotal", "VAT", "Total", "Problems", "Uploaded (UTC)", "Decided by", "Reason",
+    "Currency", "Subtotal", "Delivery charge", "VAT", "Total", "Problems",
+    "Uploaded (UTC)", "Decided by", "Reason",
 ]  # fmt: skip
 
 
@@ -18,7 +19,7 @@ def to_csv(rows: list[dict]) -> str:
     writer.writerow(COLUMNS)
     for row in rows:
         paper = row["fields"] or {}
-        amounts = [paper.get(name) for name in ("subtotal", "vat", "total")]
+        amounts = [paper.get(name) for name in ("subtotal", "freight", "vat", "total")]
         writer.writerow(
             [
                 row["id"],
